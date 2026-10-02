@@ -1,0 +1,1860 @@
+year,round,board,white,black,result,walkover
+2021,1,1,"Caruana, F","Chigaev, M",1,0
+2021,1,2,"Tabatabaei, M","Aronian, L",0.5,0
+2021,1,3,"Firouzja, A","Abasov, N",1,0
+2021,1,4,"Niemann, H","Vachier Lagrave, M",0.5,0
+2021,1,5,"Vitiugov, N","Dreev, A",0.5,0
+2021,1,6,"Erigaisi, A","Esipenko, A",0.5,0
+2021,1,7,"Harikrishna, P","Kovalev, V",0.5,0
+2021,1,8,"Moussard, J","Dubov, D",0.5,0
+2021,1,9,"Alekseenko, K","Shevchenko, K",1,0
+2021,1,10,"Ponomariov, R","Fedoseev, V",0.5,0
+2021,1,11,"Yu, Y","Keymer, V",0.5,0
+2021,1,12,"Durarbayli, V","Maghsoodloo, P",0,0
+2021,1,13,"Xiong, J","Zhou, J",0.5,0
+2021,1,14,"Pichot, A","Artemiev, V",0,0
+2021,1,15,"Svidler, P","Movsesian, S",0.5,0
+2021,1,16,"Yilmaz, M","Eljanov, P",0.5,0
+2021,1,17,"Navara, D","Kravtsiv, M",0.5,0
+2021,1,18,"Kuzubov, Y","Van Foreest, J",0.5,0
+2021,1,19,"Wojtaszek, R","Martirosyan, H",1,0
+2021,1,20,"Hovhannisyan, R","Korobov, A",0.5,0
+2021,1,21,"Kryvoruchko, Y","Onyshchuk, V",1,0
+2021,1,22,"Brkic, A","Matlakov, M",1,0
+2021,1,23,"Gelfand, B","Kollars, D",0,0
+2021,1,24,"Yakubboev, N","Mamedov, R",1,0
+2021,1,25,"Adhiban, B","Sethuraman, S",0.5,0
+2021,1,26,"Antipov, M","Predke, A",0,0
+2021,1,27,"Sargissian, G","Praggnanandhaa, R",0.5,0
+2021,1,28,"Ganguly, S","Sjugirov, S",0.5,0
+2021,1,29,"Grandelius, N","Indjic, A",0.5,0
+2021,1,30,"Sadhwani, R","Cheparinov, I",0.5,0
+2021,1,31,"Ponkratov, P","Zvjaginsev, V",1,0
+2021,1,32,"Henriquez Villagra, C","Shirov, A",0.5,0
+2021,1,33,"Anton Guijarro, D","Ter Sahakyan, S",0.5,0
+2021,1,34,"Ivic, V","Howell, D",0,0
+2021,1,35,"Jumabayev, R","Petrosyan, M",0,0
+2021,1,36,"Adly, A","Rakhmanov, A",0.5,0
+2021,1,37,"Cori, J","Goryachkina, A",0.5,0
+2021,1,38,"Bartel, M","Najer, E",0.5,0
+2021,1,39,"Oparin, G","Sindarov, J",0.5,0
+2021,1,40,"Jobava, B","Sevian, S",0.5,0
+2021,1,41,"Nihal, Sarin","Georgiev, K",1,0
+2021,1,42,"Gretarsson, H","Volokitin, A",0.5,0
+2021,1,43,"Demchenko, A","Nguyen, T",0.5,0
+2021,1,44,"Neiksans, A","Sarana, A",1,0
+2021,1,45,"Donchenko, A","Bjerre, J",0.5,0
+2021,1,46,"Meshkovs, N","Swiercz, D",0,0
+2021,1,47,"Abdusattorov, N","Kuybokarov, T",0.5,0
+2021,1,48,"Van Foreest, L","Tari, A",0.5,0
+2021,1,49,"Saric, I","Suleymanli, A",1,0
+2021,1,50,"Vokhidov, S","Deac, B",0.5,0
+2021,1,51,"Paravyan, D","Morovic Fernandez, I",0.5,0
+2021,1,52,"Budisavljevic, L","Bluebaum, M",0,0
+2021,1,53,"Gukesh, D","Rakotomaharo, F",1,0
+2021,1,54,"Miezis, N","Sasikiran, K",0.5,0
+2021,2,1,"Nihal, Sarin","Caruana, F",0.5,0
+2021,2,2,"Swiercz, D","Firouzja, A",0,0
+2021,2,3,"Saric, I","Alekseenko, K",1,0
+2021,2,4,"Maghsoodloo, P","Gukesh, D",0.5,0
+2021,2,5,"Artemiev, V","Brkic, A",0.5,0
+2021,2,6,"Bluebaum, M","Wojtaszek, R",0.5,0
+2021,2,7,"Kollars, D","Kryvoruchko, Y",0.5,0
+2021,2,8,"Predke, A","Yakubboev, N",1,0
+2021,2,9,"Petrosyan, M","Ponkratov, P",0.5,0
+2021,2,10,"Howell, D","Neiksans, A",0.5,0
+2021,2,11,"Aronian, L","Niemann, H",1,0
+2021,2,12,"Vachier Lagrave, M","Tabatabaei, M",1,0
+2021,2,13,"Kovalev, V","Vitiugov, N",0.5,0
+2021,2,14,"Esipenko, A","Moussard, J",0.5,0
+2021,2,15,"Dreev, A","Harikrishna, P",1,0
+2021,2,16,"Dubov, D","Erigaisi, A",0.5,0
+2021,2,17,"Fedoseev, V","Yilmaz, M",1,0
+2021,2,18,"Zhou, J","Yu, Y",0,0
+2021,2,19,"Keymer, V","Xiong, J",1,0
+2021,2,20,"Kravtsiv, M","Svidler, P",0.5,0
+2021,2,21,"Eljanov, P","Ponomariov, R",0,0
+2021,2,22,"Movsesian, S","Navara, D",0.5,0
+2021,2,23,"Van Foreest, J","Hovhannisyan, R",0,0
+2021,2,24,"Korobov, A","Kuzubov, Y",1,0
+2021,2,25,"Praggnanandhaa, R","Adhiban, B",1,0
+2021,2,26,"Sethuraman, S","Sargissian, G",0.5,0
+2021,2,27,"Sjugirov, S","Sadhwani, R",1,0
+2021,2,28,"Ter Sahakyan, S","Grandelius, N",0.5,0
+2021,2,29,"Cheparinov, I","Ganguly, S",0.5,0
+2021,2,30,"Shirov, A","Adly, A",1,0
+2021,2,31,"Indjic, A","Anton Guijarro, D",0.5,0
+2021,2,32,"Rakhmanov, A","Henriquez Villagra, C",0,0
+2021,2,33,"Sindarov, J","Cori, J",0.5,0
+2021,2,34,"Najer, E","Jobava, B",1,0
+2021,2,35,"Goryachkina, A","Oparin, G",0,0
+2021,2,36,"Sevian, S","Bartel, M",1,0
+2021,2,37,"Volokitin, A","Van Foreest, L",0.5,0
+2021,2,38,"Bjerre, J","Demchenko, A",0,0
+2021,2,39,"Nguyen, T","Donchenko, A",0,0
+2021,2,40,"Morovic Fernandez, I","Abdusattorov, N",0.5,0
+2021,2,41,"Tari, A","Gretarsson, H",1,0
+2021,2,42,"Deac, B","Miezis, N",0.5,0
+2021,2,43,"Kuybokarov, T","Paravyan, D",1,0
+2021,2,44,"Sasikiran, K","Vokhidov, S",1,0
+2021,2,45,"Matlakov, M","Martirosyan, H",0.5,0
+2021,2,46,"Onyshchuk, V","Gelfand, B",0.5,0
+2021,2,47,"Mamedov, R","Antipov, M",1,0
+2021,2,48,"Zvjaginsev, V","Jumabayev, R",1,0
+2021,2,49,"Sarana, A","Ivic, V",1,0
+2021,2,50,"Chigaev, M","Georgiev, K",1,0
+2021,2,51,"Abasov, N","Meshkovs, N",1,0
+2021,2,52,"Shevchenko, K","Budisavljevic, L",1,0
+2021,2,53,"Suleymanli, A","Durarbayli, V",0,0
+2021,2,54,"Rakotomaharo, F","Pichot, A",0,0
+2021,3,1,"Firouzja, A","Predke, A",1,0
+2021,3,2,"Caruana, F","Saric, I",0.5,0
+2021,3,3,"Demchenko, A","Aronian, L",0.5,0
+2021,3,4,"Donchenko, A","Vachier Lagrave, M",0.5,0
+2021,3,5,"Tari, A","Fedoseev, V",0.5,0
+2021,3,6,"Yu, Y","Bluebaum, M",1,0
+2021,3,7,"Sasikiran, K","Maghsoodloo, P",0.5,0
+2021,3,8,"Gukesh, D","Artemiev, V",0.5,0
+2021,3,9,"Wojtaszek, R","Dreev, A",0.5,0
+2021,3,10,"Ponomariov, R","Korobov, A",0.5,0
+2021,3,11,"Kryvoruchko, Y","Keymer, V",0.5,0
+2021,3,12,"Hovhannisyan, R","Sjugirov, S",1,0
+2021,3,13,"Ponkratov, P","Kollars, D",1,0
+2021,3,14,"Brkic, A","Shirov, A",0.5,0
+2021,3,15,"Praggnanandhaa, R","Howell, D",0.5,0
+2021,3,16,"Henriquez Villagra, C","Najer, E",0,0
+2021,3,17,"Oparin, G","Petrosyan, M",0.5,0
+2021,3,18,"Neiksans, A","Sevian, S",0.5,0
+2021,3,19,"Kuybokarov, T","Nihal, Sarin",0,0
+2021,3,20,"Vitiugov, N","Abasov, N",0.5,0
+2021,3,21,"Kovalev, V","Esipenko, A",0.5,0
+2021,3,22,"Durarbayli, V","Dubov, D",0,0
+2021,3,23,"Alekseenko, K","Movsesian, S",0.5,0
+2021,3,24,"Svidler, P","Shevchenko, K",0.5,0
+2021,3,25,"Navara, D","Sethuraman, S",1,0
+2021,3,26,"Erigaisi, A","Mamedov, R",0.5,0
+2021,3,27,"Sargissian, G","Kravtsiv, M",1,0
+2021,3,28,"Grandelius, N","Zvjaginsev, V",0.5,0
+2021,3,29,"Moussard, J","Cheparinov, I",1,0
+2021,3,30,"Anton Guijarro, D","Sindarov, J",1,0
+2021,3,31,"Cori, J","Indjic, A",0,0
+2021,3,32,"Pichot, A","Volokitin, A",0.5,0
+2021,3,33,"Yakubboev, N","Sarana, A",0.5,0
+2021,3,34,"Ganguly, S","Swiercz, D",0,0
+2021,3,35,"Abdusattorov, N","Ter Sahakyan, S",0.5,0
+2021,3,36,"Van Foreest, L","Deac, B",0,0
+2021,3,37,"Miezis, N","Chigaev, M",0,0
+2021,3,38,"Harikrishna, P","Morovic Fernandez, I",1,0
+2021,3,39,"Xiong, J","Kuzubov, Y",0.5,0
+2021,3,40,"Martirosyan, H","Eljanov, P",0.5,0
+2021,3,41,"Sadhwani, R","Van Foreest, J",0.5,0
+2021,3,42,"Adly, A","Matlakov, M",0.5,0
+2021,3,43,"Gelfand, B","Goryachkina, A",0.5,0
+2021,3,44,"Adhiban, B","Onyshchuk, V",0,0
+2021,3,45,"Bartel, M","Rakhmanov, A",0.5,0
+2021,3,46,"Paravyan, D","Jobava, B",0,0
+2021,3,47,"Tabatabaei, M","Gretarsson, H",1,0
+2021,3,48,"Niemann, H","Nguyen, T",0.5,0
+2021,3,49,"Vokhidov, S","Zhou, J",0,0
+2021,3,50,"Yilmaz, M","Bjerre, J",0.5,0
+2021,3,51,"Jumabayev, R","Meshkovs, N",0.5,0
+2021,3,52,"Antipov, M","Suleymanli, A",1,0
+2021,3,53,"Ivic, V","Budisavljevic, L",0.5,0
+2021,3,54,"Georgiev, K","Rakotomaharo, F",0.5,0
+2021,4,1,"Yu, Y","Firouzja, A",0.5,0
+2021,4,2,"Nihal, Sarin","Ponkratov, P",0.5,0
+2021,4,3,"Najer, E","Saric, I",0.5,0
+2021,4,4,"Aronian, L","Hovhannisyan, R",0.5,0
+2021,4,5,"Swiercz, D","Caruana, F",0.5,0
+2021,4,6,"Vachier Lagrave, M","Demchenko, A",1,0
+2021,4,7,"Dubov, D","Donchenko, A",0.5,0
+2021,4,8,"Fedoseev, V","Gukesh, D",0.5,0
+2021,4,9,"Maghsoodloo, P","Tari, A",0,0
+2021,4,10,"Artemiev, V","Sasikiran, K",0.5,0
+2021,4,11,"Deac, B","Navara, D",0.5,0
+2021,4,12,"Chigaev, M","Wojtaszek, R",0.5,0
+2021,4,13,"Korobov, A","Moussard, J",0.5,0
+2021,4,14,"Dreev, A","Kryvoruchko, Y",0.5,0
+2021,4,15,"Predke, A","Ponomariov, R",0.5,0
+2021,4,16,"Keymer, V","Sargissian, G",0.5,0
+2021,4,17,"Shirov, A","Neiksans, A",1,0
+2021,4,18,"Petrosyan, M","Anton Guijarro, D",1,0
+2021,4,19,"Howell, D","Brkic, A",0.5,0
+2021,4,20,"Indjic, A","Oparin, G",0.5,0
+2021,4,21,"Sevian, S","Praggnanandhaa, R",1,0
+2021,4,22,"Shevchenko, K","Vitiugov, N",0,0
+2021,4,23,"Esipenko, A","Zhou, J",1,0
+2021,4,24,"Movsesian, S","Harikrishna, P",0,0
+2021,4,25,"Onyshchuk, V","Alekseenko, K",0,0
+2021,4,26,"Kollars, D","Svidler, P",0.5,0
+2021,4,27,"Mamedov, R","Kovalev, V",0.5,0
+2021,4,28,"Sjugirov, S","Erigaisi, A",1,0
+2021,4,29,"Jobava, B","Grandelius, N",0,0
+2021,4,30,"Volokitin, A","Yakubboev, N",0.5,0
+2021,4,31,"Sarana, A","Pichot, A",1,0
+2021,4,32,"Zvjaginsev, V","Abdusattorov, N",0,0
+2021,4,33,"Bluebaum, M","Henriquez Villagra, C",0.5,0
+2021,4,34,"Ter Sahakyan, S","Tabatabaei, M",0,0
+2021,4,35,"Abasov, N","Kuybokarov, T",0.5,0
+2021,4,36,"Martirosyan, H","Xiong, J",0,0
+2021,4,37,"Eljanov, P","Antipov, M",1,0
+2021,4,38,"Van Foreest, J","Ganguly, S",1,0
+2021,4,39,"Matlakov, M","Sadhwani, R",0.5,0
+2021,4,40,"Sethuraman, S","Gelfand, B",0.5,0
+2021,4,41,"Cheparinov, I","Adly, A",0.5,0
+2021,4,42,"Rakhmanov, A","Van Foreest, L",0.5,0
+2021,4,43,"Nguyen, T","Cori, J",0.5,0
+2021,4,44,"Goryachkina, A","Niemann, H",0.5,0
+2021,4,45,"Sindarov, J","Durarbayli, V",0.5,0
+2021,4,46,"Morovic Fernandez, I","Yilmaz, M",0,0
+2021,4,47,"Kravtsiv, M","Bartel, M",0.5,0
+2021,4,48,"Kuzubov, Y","Miezis, N",1,0
+2021,4,49,"Bjerre, J","Adhiban, B",1,0
+2021,4,50,"Gretarsson, H","Jumabayev, R",0,0
+2021,4,51,"Meshkovs, N","Paravyan, D",0.5,0
+2021,4,52,"Rakotomaharo, F","Ivic, V",0,0
+2021,4,53,"Georgiev, K","Vokhidov, S",1,0
+2021,4,54,"Budisavljevic, L","Suleymanli, A",0.5,0
+2021,5,1,"Firouzja, A","Vachier Lagrave, M",0.5,0
+2021,5,2,"Tari, A","Yu, Y",0.5,0
+2021,5,3,"Ponkratov, P","Sevian, S",0.5,0
+2021,5,4,"Saric, I","Shirov, A",0,0
+2021,5,5,"Hovhannisyan, R","Najer, E",0,0
+2021,5,6,"Petrosyan, M","Nihal, Sarin",0.5,0
+2021,5,7,"Caruana, F","Howell, D",1,0
+2021,5,8,"Oparin, G","Aronian, L",0.5,0
+2021,5,9,"Vitiugov, N","Sarana, A",0.5,0
+2021,5,10,"Donchenko, A","Esipenko, A",0.5,0
+2021,5,11,"Harikrishna, P","Swiercz, D",0.5,0
+2021,5,12,"Abdusattorov, N","Dubov, D",0.5,0
+2021,5,13,"Alekseenko, K","Deac, B",0,0
+2021,5,14,"Sasikiran, K","Fedoseev, V",1,0
+2021,5,15,"Tabatabaei, M","Artemiev, V",0.5,0
+2021,5,16,"Navara, D","Gukesh, D",1,0
+2021,5,17,"Wojtaszek, R","Keymer, V",0.5,0
+2021,5,18,"Brkic, A","Korobov, A",0,0
+2021,5,19,"Kryvoruchko, Y","Chigaev, M",0.5,0
+2021,5,20,"Moussard, J","Predke, A",0,0
+2021,5,21,"Sargissian, G","Indjic, A",1,0
+2021,5,22,"Ponomariov, R","Sjugirov, S",0.5,0
+2021,5,23,"Grandelius, N","Dreev, A",0.5,0
+2021,5,24,"Kovalev, V","Maghsoodloo, P",0,0
+2021,5,25,"Xiong, J","Abasov, N",1,0
+2021,5,26,"Svidler, P","Kuzubov, Y",0,0
+2021,5,27,"Yakubboev, N","Eljanov, P",0.5,0
+2021,5,28,"Yilmaz, M","Van Foreest, J",1,0
+2021,5,29,"Praggnanandhaa, R","Mamedov, R",1,0
+2021,5,30,"Anton Guijarro, D","Bjerre, J",1,0
+2021,5,31,"Henriquez Villagra, C","Volokitin, A",0,0
+2021,5,32,"Demchenko, A","Kollars, D",0,0
+2021,5,33,"Neiksans, A","Bluebaum, M",0,0
+2021,5,34,"Kuybokarov, T","Matlakov, M",0.5,0
+2021,5,35,"Gelfand, B","Zvjaginsev, V",0.5,0
+2021,5,36,"Ivic, V","Cheparinov, I",1,0
+2021,5,37,"Jumabayev, R","Onyshchuk, V",0,0
+2021,5,38,"Sadhwani, R","Rakhmanov, A",1,0
+2021,5,39,"Cori, J","Sethuraman, S",0.5,0
+2021,5,40,"Niemann, H","Ter Sahakyan, S",0.5,0
+2021,5,41,"Erigaisi, A","Goryachkina, A",1,0
+2021,5,42,"Adly, A","Shevchenko, K",0,0
+2021,5,43,"Durarbayli, V","Jobava, B",0,0
+2021,5,44,"Zhou, J","Sindarov, J",0.5,0
+2021,5,45,"Pichot, A","Georgiev, K",1,0
+2021,5,46,"Bartel, M","Movsesian, S",0.5,0
+2021,5,47,"Van Foreest, L","Kravtsiv, M",0.5,0
+2021,5,48,"Paravyan, D","Nguyen, T",0.5,0
+2021,5,49,"Miezis, N","Martirosyan, H",0,0
+2021,5,50,"Antipov, M","Morovic Fernandez, I",1,0
+2021,5,51,"Ganguly, S","Budisavljevic, L",1,0
+2021,5,52,"Vokhidov, S","Meshkovs, N",1,0
+2021,5,53,"Adhiban, B","Rakotomaharo, F",1,0
+2021,5,54,"Suleymanli, A","Gretarsson, H",1,0
+2021,6,1,"Shirov, A","Firouzja, A",0.5,0
+2021,6,2,"Najer, E","Caruana, F",0.5,0
+2021,6,3,"Vachier Lagrave, M","Ponkratov, P",1,0
+2021,6,4,"Sevian, S","Yu, Y",0.5,0
+2021,6,5,"Nihal, Sarin","Navara, D",0.5,0
+2021,6,6,"Korobov, A","Tari, A",0.5,0
+2021,6,7,"Predke, A","Sasikiran, K",0,0
+2021,6,8,"Deac, B","Sargissian, G",0.5,0
+2021,6,9,"Vitiugov, N","Petrosyan, M",0.5,0
+2021,6,10,"Aronian, L","Donchenko, A",0.5,0
+2021,6,11,"Esipenko, A","Abdusattorov, N",1,0
+2021,6,12,"Bluebaum, M","Harikrishna, P",0.5,0
+2021,6,13,"Dubov, D","Saric, I",1,0
+2021,6,14,"Maghsoodloo, P","Tabatabaei, M",0.5,0
+2021,6,15,"Swiercz, D","Xiong, J",0.5,0
+2021,6,16,"Artemiev, V","Ponomariov, R",0.5,0
+2021,6,17,"Kollars, D","Wojtaszek, R",0.5,0
+2021,6,18,"Kuzubov, Y","Kryvoruchko, Y",0.5,0
+2021,6,19,"Sjugirov, S","Yilmaz, M",1,0
+2021,6,20,"Chigaev, M","Grandelius, N",0.5,0
+2021,6,21,"Dreev, A","Anton Guijarro, D",0,0
+2021,6,22,"Keymer, V","Oparin, G",0.5,0
+2021,6,23,"Volokitin, A","Hovhannisyan, R",0.5,0
+2021,6,24,"Sarana, A","Praggnanandhaa, R",1,0
+2021,6,25,"Indjic, A","Alekseenko, K",0.5,0
+2021,6,26,"Fedoseev, V","Pichot, A",1,0
+2021,6,27,"Eljanov, P","Brkic, A",1,0
+2021,6,28,"Howell, D","Yakubboev, N",1,0
+2021,6,29,"Gukesh, D","Sadhwani, R",0,0
+2021,6,30,"Onyshchuk, V","Erigaisi, A",1,0
+2021,6,31,"Jobava, B","Moussard, J",1,0
+2021,6,32,"Shevchenko, K","Kuybokarov, T",1,0
+2021,6,33,"Van Foreest, J","Ivic, V",0.5,0
+2021,6,34,"Martirosyan, H","Svidler, P",0.5,0
+2021,6,35,"Matlakov, M","Antipov, M",0.5,0
+2021,6,36,"Ter Sahakyan, S","Gelfand, B",1,0
+2021,6,37,"Mamedov, R","Ganguly, S",0.5,0
+2021,6,38,"Zvjaginsev, V","Cori, J",0.5,0
+2021,6,39,"Sethuraman, S","Demchenko, A",0,0
+2021,6,40,"Abasov, N","Henriquez Villagra, C",0.5,0
+2021,6,41,"Bjerre, J","Niemann, H",0,0
+2021,6,42,"Nguyen, T","Kovalev, V",0.5,0
+2021,6,43,"Zhou, J","Bartel, M",1,0
+2021,6,44,"Movsesian, S","Van Foreest, L",1,0
+2021,6,45,"Kravtsiv, M","Neiksans, A",1,0
+2021,6,46,"Sindarov, J","Jumabayev, R",1,0
+2021,6,47,"Goryachkina, A","Adhiban, B",0.5,0
+2021,6,48,"Cheparinov, I","Durarbayli, V",0.5,0
+2021,6,49,"Rakhmanov, A","Vokhidov, S",0.5,0
+2021,6,50,"Georgiev, K","Paravyan, D",0.5,0
+2021,6,51,"Suleymanli, A","Adly, A",1,0
+2021,6,52,"Meshkovs, N","Budisavljevic, L",0.5,0
+2021,6,53,"Morovic Fernandez, I","Miezis, N",0.5,0
+2021,6,54,"Gretarsson, H","Rakotomaharo, F",1,0
+2021,7,1,"Firouzja, A","Najer, E",1,0
+2021,7,2,"Sasikiran, K","Vachier Lagrave, M",0.5,0
+2021,7,3,"Esipenko, A","Shirov, A",0.5,0
+2021,7,4,"Caruana, F","Sevian, S",0.5,0
+2021,7,5,"Anton Guijarro, D","Dubov, D",0.5,0
+2021,7,6,"Yu, Y","Deac, B",0.5,0
+2021,7,7,"Navara, D","Sarana, A",0.5,0
+2021,7,8,"Petrosyan, M","Korobov, A",0.5,0
+2021,7,9,"Sargissian, G","Nihal, Sarin",0.5,0
+2021,7,10,"Tari, A","Sjugirov, S",0.5,0
+2021,7,11,"Volokitin, A","Aronian, L",1,0
+2021,7,12,"Donchenko, A","Vitiugov, N",0,0
+2021,7,13,"Harikrishna, P","Chigaev, M",1,0
+2021,7,14,"Swiercz, D","Fedoseev, V",0,0
+2021,7,15,"Bluebaum, M","Maghsoodloo, P",0,0
+2021,7,16,"Xiong, J","Shevchenko, K",0,0
+2021,7,17,"Hovhannisyan, R","Artemiev, V",0.5,0
+2021,7,18,"Tabatabaei, M","Eljanov, P",0.5,0
+2021,7,19,"Wojtaszek, R","Kuzubov, Y",0.5,0
+2021,7,20,"Kryvoruchko, Y","Jobava, B",1,0
+2021,7,21,"Sadhwani, R","Predke, A",0,0
+2021,7,22,"Grandelius, N","Keymer, V",1,0
+2021,7,23,"Ponkratov, P","Onyshchuk, V",1,0
+2021,7,24,"Ponomariov, R","Howell, D",0,0
+2021,7,25,"Oparin, G","Kollars, D",1,0
+2021,7,26,"Alekseenko, K","Kravtsiv, M",1,0
+2021,7,27,"Demchenko, A","Movsesian, S",1,0
+2021,7,28,"Abdusattorov, N","Indjic, A",0.5,0
+2021,7,29,"Saric, I","Ter Sahakyan, S",0,0
+2021,7,30,"Niemann, H","Sindarov, J",1,0
+2021,7,31,"Yilmaz, M","Dreev, A",1,0
+2021,7,32,"Ivic, V","Zhou, J",0.5,0
+2021,7,33,"Svidler, P","Praggnanandhaa, R",0.5,0
+2021,7,34,"Brkic, A","Van Foreest, J",1,0
+2021,7,35,"Yakubboev, N","Matlakov, M",0.5,0
+2021,7,36,"Henriquez Villagra, C","Mamedov, R",0.5,0
+2021,7,37,"Cori, J","Martirosyan, H",1,0
+2021,7,38,"Antipov, M","Gukesh, D",0.5,0
+2021,7,39,"Ganguly, S","Abasov, N",0.5,0
+2021,7,40,"Erigaisi, A","Zvjaginsev, V",1,0
+2021,7,41,"Kovalev, V","Kuybokarov, T",0,0
+2021,7,42,"Moussard, J","Nguyen, T",0.5,0
+2021,7,43,"Pichot, A","Suleymanli, A",0.5,0
+2021,7,44,"Gelfand, B","Bartel, M",0.5,0
+2021,7,45,"Adhiban, B","Georgiev, K",0.5,0
+2021,7,46,"Van Foreest, L","Cheparinov, I",0.5,0
+2021,7,47,"Neiksans, A","Rakhmanov, A",0.5,0
+2021,7,48,"Paravyan, D","Goryachkina, A",0.5,0
+2021,7,49,"Durarbayli, V","Bjerre, J",1,0
+2021,7,50,"Vokhidov, S","Sethuraman, S",0.5,0
+2021,7,51,"Jumabayev, R","Morovic Fernandez, I",0.5,0
+2021,7,52,"Adly, A","Meshkovs, N",1,0
+2021,7,53,"Budisavljevic, L","Gretarsson, H",0,0
+2021,7,54,"Rakotomaharo, F","Miezis, N",0,0
+2021,8,1,"Firouzja, A","Sasikiran, K",1,0
+2021,8,2,"Vachier Lagrave, M","Shirov, A",0.5,0
+2021,8,3,"Grandelius, N","Caruana, F",0,0
+2021,8,4,"Vitiugov, N","Ponkratov, P",1,0
+2021,8,5,"Howell, D","Esipenko, A",1,0
+2021,8,6,"Najer, E","Harikrishna, P",0.5,0
+2021,8,7,"Dubov, D","Oparin, G",0,0
+2021,8,8,"Fedoseev, V","Anton Guijarro, D",0,0
+2021,8,9,"Sarana, A","Yu, Y",0.5,0
+2021,8,10,"Maghsoodloo, P","Nihal, Sarin",0.5,0
+2021,8,11,"Sevian, S","Navara, D",1,0
+2021,8,12,"Korobov, A","Volokitin, A",1,0
+2021,8,13,"Deac, B","Kryvoruchko, Y",0.5,0
+2021,8,14,"Predke, A","Tari, A",1,0
+2021,8,15,"Shevchenko, K","Sargissian, G",0.5,0
+2021,8,16,"Sjugirov, S","Petrosyan, M",0.5,0
+2021,8,17,"Tabatabaei, M","Alekseenko, K",0,0
+2021,8,18,"Artemiev, V","Niemann, H",0.5,0
+2021,8,19,"Eljanov, P","Hovhannisyan, R",1,0
+2021,8,20,"Ter Sahakyan, S","Wojtaszek, R",0.5,0
+2021,8,21,"Kuzubov, Y","Demchenko, A",0.5,0
+2021,8,22,"Aronian, L","Yilmaz, M",0.5,0
+2021,8,23,"Onyshchuk, V","Xiong, J",0,0
+2021,8,24,"Zhou, J","Cori, J",0,0
+2021,8,25,"Brkic, A","Donchenko, A",0.5,0
+2021,8,26,"Kollars, D","Swiercz, D",0.5,0
+2021,8,27,"Praggnanandhaa, R","Abdusattorov, N",0.5,0
+2021,8,28,"Indjic, A","Bluebaum, M",0.5,0
+2021,8,29,"Chigaev, M","Sadhwani, R",0.5,0
+2021,8,30,"Jobava, B","Erigaisi, A",0.5,0
+2021,8,31,"Kuybokarov, T","Ponomariov, R",0.5,0
+2021,8,32,"Keymer, V","Ivic, V",1,0
+2021,8,33,"Sindarov, J","Svidler, P",0.5,0
+2021,8,34,"Matlakov, M","Ganguly, S",0.5,0
+2021,8,35,"Mamedov, R","Pichot, A",0,0
+2021,8,36,"Movsesian, S","Saric, I",0,0
+2021,8,37,"Gukesh, D","Yakubboev, N",0,0
+2021,8,38,"Abasov, N","Antipov, M",0,0
+2021,8,39,"Dreev, A","Henriquez Villagra, C",0.5,0
+2021,8,40,"Kravtsiv, M","Moussard, J",0.5,0
+2021,8,41,"Nguyen, T","Durarbayli, V",0.5,0
+2021,8,42,"Suleymanli, A","Gelfand, B",0.5,0
+2021,8,43,"Van Foreest, J","Adly, A",1,0
+2021,8,44,"Bartel, M","Adhiban, B",0.5,0
+2021,8,45,"Cheparinov, I","Goryachkina, A",1,0
+2021,8,46,"Rakhmanov, A","Georgiev, K",1,0
+2021,8,47,"Gretarsson, H","Paravyan, D",0.5,0
+2021,8,48,"Miezis, N","Kovalev, V",0,0
+2021,8,49,"Martirosyan, H","Neiksans, A",0.5,0
+2021,8,50,"Sethuraman, S","Van Foreest, L",1,0
+2021,8,51,"Zvjaginsev, V","Vokhidov, S",1,0
+2021,8,52,"Bjerre, J","Jumabayev, R",0.5,0
+2021,8,53,"Meshkovs, N","Morovic Fernandez, I",1,0
+2021,8,54,"Budisavljevic, L","Rakotomaharo, F",0.5,0
+2021,9,1,"Caruana, F","Firouzja, A",1,0
+2021,9,2,"Anton Guijarro, D","Vachier Lagrave, M",0.5,0
+2021,9,3,"Shirov, A","Vitiugov, N",0.5,0
+2021,9,4,"Howell, D","Korobov, A",1,0
+2021,9,5,"Oparin, G","Predke, A",0.5,0
+2021,9,6,"Harikrishna, P","Sevian, S",0.5,0
+2021,9,7,"Alekseenko, K","Sjugirov, S",0.5,0
+2021,9,8,"Yu, Y","Najer, E",1,0
+2021,9,9,"Petrosyan, M","Maghsoodloo, P",0.5,0
+2021,9,10,"Sasikiran, K","Eljanov, P",1,0
+2021,9,11,"Kryvoruchko, Y","Shevchenko, K",0.5,0
+2021,9,12,"Sargissian, G","Sarana, A",1,0
+2021,9,13,"Nihal, Sarin","Deac, B",0.5,0
+2021,9,14,"Cori, J","Esipenko, A",0,0
+2021,9,15,"Volokitin, A","Dubov, D",0,0
+2021,9,16,"Demchenko, A","Fedoseev, V",0,0
+2021,9,17,"Xiong, J","Ter Sahakyan, S",0.5,0
+2021,9,18,"Tari, A","Artemiev, V",0,0
+2021,9,19,"Navara, D","Keymer, V",0,0
+2021,9,20,"Wojtaszek, R","Niemann, H",0.5,0
+2021,9,21,"Yilmaz, M","Grandelius, N",0.5,0
+2021,9,22,"Ponkratov, P","Kuzubov, Y",0,0
+2021,9,23,"Pichot, A","Aronian, L",0,0
+2021,9,24,"Donchenko, A","Hovhannisyan, R",0.5,0
+2021,9,25,"Swiercz, D","Brkic, A",1,0
+2021,9,26,"Abdusattorov, N","Kollars, D",1,0
+2021,9,27,"Saric, I","Praggnanandhaa, R",1,0
+2021,9,28,"Bluebaum, M","Jobava, B",1,0
+2021,9,29,"Yakubboev, N","Chigaev, M",0.5,0
+2021,9,30,"Antipov, M","Tabatabaei, M",1,0
+2021,9,31,"Erigaisi, A","Kuybokarov, T",0.5,0
+2021,9,32,"Ponomariov, R","Indjic, A",0.5,0
+2021,9,33,"Sadhwani, R","Dreev, A",1,0
+2021,9,34,"Svidler, P","Onyshchuk, V",1,0
+2021,9,35,"Kravtsiv, M","Van Foreest, J",0,0
+2021,9,36,"Sethuraman, S","Matlakov, M",0.5,0
+2021,9,37,"Henriquez Villagra, C","Cheparinov, I",1,0
+2021,9,38,"Ivic, V","Rakhmanov, A",0.5,0
+2021,9,39,"Kovalev, V","Sindarov, J",0,0
+2021,9,40,"Moussard, J","Suleymanli, A",0.5,0
+2021,9,41,"Durarbayli, V","Zvjaginsev, V",0,0
+2021,9,42,"Ganguly, S","Zhou, J",0,0
+2021,9,43,"Mamedov, R","Nguyen, T",0.5,0
+2021,9,44,"Gelfand, B","Movsesian, S",1,0
+2021,9,45,"Adhiban, B","Martirosyan, H",0,0
+2021,9,46,"Paravyan, D","Bartel, M",0,0
+2021,9,47,"Gukesh, D","Gretarsson, H",0.5,0
+2021,9,48,"Neiksans, A","Abasov, N",0.5,0
+2021,9,49,"Jumabayev, R","Van Foreest, L",1,0
+2021,9,50,"Adly, A","Bjerre, J",1,0
+2021,9,51,"Goryachkina, A","Meshkovs, N",0.5,0
+2021,9,52,"Georgiev, K","Miezis, N",1,0
+2021,9,53,"Rakotomaharo, F","Vokhidov, S",0,0
+2021,9,54,"Morovic Fernandez, I","Budisavljevic, L",0.5,0
+2021,10,1,"Firouzja, A","Howell, D",1,0
+2021,10,2,"Vachier Lagrave, M","Caruana, F",0.5,0
+2021,10,3,"Vitiugov, N","Oparin, G",0,0
+2021,10,4,"Shirov, A","Yu, Y",0.5,0
+2021,10,5,"Predke, A","Anton Guijarro, D",0.5,0
+2021,10,6,"Sevian, S","Sargissian, G",0.5,0
+2021,10,7,"Esipenko, A","Sasikiran, K",1,0
+2021,10,8,"Sjugirov, S","Harikrishna, P",0.5,0
+2021,10,9,"Dubov, D","Kryvoruchko, Y",0.5,0
+2021,10,10,"Keymer, V","Alekseenko, K",1,0
+2021,10,11,"Fedoseev, V","Nihal, Sarin",0.5,0
+2021,10,12,"Maghsoodloo, P","Deac, B",0,0
+2021,10,13,"Artemiev, V","Petrosyan, M",0.5,0
+2021,10,14,"Korobov, A","Shevchenko, K",0.5,0
+2021,10,15,"Kuzubov, Y","Grandelius, N",0.5,0
+2021,10,16,"Aronian, L","Abdusattorov, N",1,0
+2021,10,17,"Niemann, H","Xiong, J",0,0
+2021,10,18,"Eljanov, P","Saric, I",0.5,0
+2021,10,19,"Yilmaz, M","Wojtaszek, R",1,0
+2021,10,20,"Najer, E","Bluebaum, M",0.5,0
+2021,10,21,"Sarana, A","Sadhwani, R",1,0
+2021,10,22,"Ter Sahakyan, S","Swiercz, D",0.5,0
+2021,10,23,"Svidler, P","Antipov, M",0.5,0
+2021,10,24,"Erigaisi, A","Navara, D",0.5,0
+2021,10,25,"Van Foreest, J","Ponomariov, R",1,0
+2021,10,26,"Zhou, J","Ponkratov, P",0,0
+2021,10,27,"Hovhannisyan, R","Cori, J",0.5,0
+2021,10,28,"Indjic, A","Volokitin, A",0,0
+2021,10,29,"Zvjaginsev, V","Demchenko, A",0.5,0
+2021,10,30,"Sindarov, J","Donchenko, A",0.5,0
+2021,10,31,"Kuybokarov, T","Tari, A",0.5,0
+2021,10,32,"Chigaev, M","Henriquez Villagra, C",0,0
+2021,10,33,"Rakhmanov, A","Yakubboev, N",0.5,0
+2021,10,34,"Matlakov, M","Ivic, V",1,0
+2021,10,35,"Praggnanandhaa, R","Gelfand, B",0.5,0
+2021,10,36,"Kollars, D","Tabatabaei, M",0,0
+2021,10,37,"Bartel, M","Moussard, J",0,0
+2021,10,38,"Nguyen, T","Pichot, A",1,0
+2021,10,39,"Martirosyan, H","Sethuraman, S",0.5,0
+2021,10,40,"Suleymanli, A","Brkic, A",0,0
+2021,10,41,"Jobava, B","Jumabayev, R",0.5,0
+2021,10,42,"Onyshchuk, V","Mamedov, R",1,0
+2021,10,43,"Cheparinov, I","Kravtsiv, M",1,0
+2021,10,44,"Georgiev, K","Gukesh, D",0,0
+2021,10,45,"Abasov, N","Adly, A",0,0
+2021,10,46,"Dreev, A","Ganguly, S",0,0
+2021,10,47,"Gretarsson, H","Kovalev, V",0.5,0
+2021,10,48,"Vokhidov, S","Durarbayli, V",0.5,0
+2021,10,49,"Goryachkina, A","Neiksans, A",1,0
+2021,10,50,"Meshkovs, N","Adhiban, B",0.5,0
+2021,10,51,"Movsesian, S","Paravyan, D",0.5,0
+2021,10,52,"Bjerre, J","Morovic Fernandez, I",1,0
+2021,10,53,"Miezis, N","Budisavljevic, L",1,0
+2021,10,54,"Van Foreest, L","Rakotomaharo, F",0.5,0
+2021,11,1,"Oparin, G","Firouzja, A",0.5,0
+2021,11,2,"Caruana, F","Predke, A",0.5,0
+2021,11,3,"Yu, Y","Vachier Lagrave, M",0.5,0
+2021,11,4,"Deac, B","Esipenko, A",0.5,0
+2021,11,5,"Sargissian, G","Shirov, A",0.5,0
+2021,11,6,"Anton Guijarro, D","Sevian, S",0.5,0
+2021,11,7,"Howell, D","Keymer, V",0.5,0
+2021,11,8,"Kryvoruchko, Y","Aronian, L",0.5,0
+2021,11,9,"Sjugirov, S","Vitiugov, N",0.5,0
+2021,11,10,"Harikrishna, P","Kuzubov, Y",0.5,0
+2021,11,11,"Nihal, Sarin","Dubov, D",0.5,0
+2021,11,12,"Petrosyan, M","Fedoseev, V",0.5,0
+2021,11,13,"Xiong, J","Sarana, A",0.5,0
+2021,11,14,"Shevchenko, K","Artemiev, V",0,0
+2021,11,15,"Sasikiran, K","Korobov, A",0,0
+2021,11,16,"Alekseenko, K","Yilmaz, M",1,0
+2021,11,17,"Volokitin, A","Maghsoodloo, P",0.5,0
+2021,11,18,"Swiercz, D","Eljanov, P",0.5,0
+2021,11,19,"Saric, I","Van Foreest, J",0.5,0
+2021,11,20,"Grandelius, N","Bluebaum, M",1,0
+2021,11,21,"Ponkratov, P","Ter Sahakyan, S",0.5,0
+2021,11,22,"Antipov, M","Najer, E",0.5,0
+2021,11,23,"Henriquez Villagra, C","Navara, D",0.5,0
+2021,11,24,"Brkic, A","Svidler, P",0.5,0
+2021,11,25,"Wojtaszek, R","Erigaisi, A",0.5,0
+2021,11,26,"Moussard, J","Matlakov, M",1,0
+2021,11,27,"Cori, J","Yakubboev, N",0.5,0
+2021,11,28,"Demchenko, A","Hovhannisyan, R",0.5,0
+2021,11,29,"Donchenko, A","Zvjaginsev, V",0,0
+2021,11,30,"Abdusattorov, N","Sindarov, J",0.5,0
+2021,11,31,"Tari, A","Nguyen, T",0.5,0
+2021,11,32,"Tabatabaei, M","Kuybokarov, T",0.5,0
+2021,11,33,"Sadhwani, R","Niemann, H",0.5,0
+2021,11,34,"Gelfand, B","Martirosyan, H",1,0
+2021,11,35,"Onyshchuk, V","Cheparinov, I",0.5,0
+2021,11,36,"Sethuraman, S","Rakhmanov, A",0,0
+2021,11,37,"Gukesh, D","Praggnanandhaa, R",0.5,0
+2021,11,38,"Ganguly, S","Chigaev, M",0,0
+2021,11,39,"Ponomariov, R","Jobava, B",1,0
+2021,11,40,"Adly, A","Zhou, J",0,0
+2021,11,41,"Kovalev, V","Indjic, A",0.5,0
+2021,11,42,"Jumabayev, R","Goryachkina, A",0,0
+2021,11,43,"Durarbayli, V","Bartel, M",0.5,0
+2021,11,44,"Pichot, A","Gretarsson, H",1,0
+2021,11,45,"Kollars, D","Suleymanli, A",1,0
+2021,11,46,"Ivic, V","Vokhidov, S",0.5,0
+2021,11,47,"Mamedov, R","Movsesian, S",0.5,0
+2021,11,48,"Adhiban, B","Miezis, N",1,0
+2021,11,49,"Paravyan, D","Bjerre, J",0.5,0
+2021,11,50,"Kravtsiv, M","Abasov, N",0.5,0
+2021,11,51,"Neiksans, A","Dreev, A",0.5,0
+2021,11,52,"Morovic Fernandez, I","Georgiev, K",0.5,0
+2021,11,53,"Rakotomaharo, F","Meshkovs, N",0.5,0
+2021,11,54,"Budisavljevic, L","Van Foreest, L",1,0
+2023,1,1,"Saric, I","Caruana, F",0,0
+2023,1,2,"Nakamura, H","Svane, R",0.5,0
+2023,1,3,"Ponomariov, R","Firouzja, A",0.5,0
+2023,1,4,"Giri, A","Sadhwani, R",0.5,0
+2023,1,5,"Mamedov, R","Gukesh, D",0.5,0
+2023,1,6,"Rapport, R","Yilmaz, M",1,0
+2023,1,7,"Warmerdam, M","Aronian, L",0,0
+2023,1,8,"Praggnanandhaa, R","Chopra, A",0.5,0
+2023,1,9,"Gledura, B","Vachier Lagrave, M",0.5,0
+2023,1,10,"Duda, J","Idani, P",1,0
+2023,1,11,"Kollars, D","Yu, Y",0,0
+2023,1,12,"Keymer, V","Murzin, V",0.5,0
+2023,1,13,"Sargsyan, S","Abdusattorov, N",0,0
+2023,1,14,"Harikrishna, P","Henriquez Villagra, C",0.5,0
+2023,1,15,"L'Ami, E","Vidit, S",1,0
+2023,1,16,"Erigaisi, A","Svane, F",1,0
+2023,1,17,"Durarbayli, V","Vitiugov, N",0.5,0
+2023,1,18,"Maghsoodloo, P","Kuzubov, Y",1,0
+2023,1,19,"Mendonca, L","Van Foreest, J",0.5,0
+2023,1,20,"Deac, B","Tari, A",0.5,0
+2023,1,21,"Theodorou, N","Sevian, S",0,0
+2023,1,22,"Shankland, S","Nguyen, T",0.5,0
+2023,1,23,"Ter Sahakyan, S","Artemiev, V",0.5,0
+2023,1,24,"Martirosyan, H","Yakubboev, N",1,0
+2023,1,25,"Iturrizaga Bonelli, E","Nihal, Sarin",0.5,0
+2023,1,26,"Xiong, J","Karthikeyan, M",0.5,0
+2023,1,27,"Gupta, A","Fedoseev, V",0,0
+2023,1,28,"Grandelius, N","Mareco, S",0.5,0
+2023,1,29,"Huschenbeth, N","Navara, D",1,0
+2023,1,30,"Sargissian, G","Bachmann, A",1,0
+2023,1,31,"Petrosyan, M","Tabatabaei, M",0,0
+2023,1,32,"Esipenko, A","Sanal, V",1,0
+2023,1,33,"Mishra, A","Sarana, A",0,0
+2023,1,34,"Amin, B","Wagner, D",1,0
+2023,1,35,"Suleymanli, A","Abasov, N",0.5,0
+2023,1,36,"Donchenko, A","Jumabayev, R",0,0
+2023,1,37,"Kuybokarov, T","Matlakov, M",1,0
+2023,1,38,"Shevchenko, K","Akobian, V",0.5,0
+2023,1,39,"Dardha, D","Bacrot, E",0,0
+2023,1,40,"Bluebaum, M","Vokhidov, S",0.5,0
+2023,1,41,"Fier, A","Wojtaszek, R",0.5,0
+2023,1,42,"Niemann, H","Amar, E",1,0
+2023,1,43,"Kozak, A","Volokitin, A",0.5,0
+2023,1,44,"Cheparinov, I","Parligras, M",1,0
+2023,1,45,"Lazavik, D","Korobov, A",0.5,0
+2023,1,46,"Sindarov, J","Maurizzi, M",0.5,0
+2023,1,47,"Adhiban, B","Predke, A",0,0
+2023,1,48,"Shirov, A","Fawzy, A",1,0
+2023,1,49,"Krasenkow, M","Anton Guijarro, D",0,0
+2023,1,50,"Ivanchuk, V","Samunenkov, I",0.5,0
+2023,1,51,"Gurel, E","Bartel, M",0.5,0
+2023,1,52,"Narayanan, S L","Rodrigue-Lemieux, S",1,0
+2023,1,53,"Greenfeld, A","Melkumyan, H",0,0
+2023,1,54,"Pichot, A","Zhalmakhanov, R",0,0
+2023,1,55,"Royal, S","Santos Latasa, J",1,0
+2023,1,56,"Aravindh, C","Wu, L",1,0
+2023,1,57,"Kolbus, D","Najer, E",0,0
+2023,2,1,"Caruana, F","Niemann, H",1,0
+2023,2,2,"Bacrot, E","Rapport, R",0.5,0
+2023,2,3,"Aronian, L","Cheparinov, I",0.5,0
+2023,2,4,"Predke, A","Duda, J",1,0
+2023,2,5,"Yu, Y","Shirov, A",0.5,0
+2023,2,6,"Abdusattorov, N","Narayanan, S L",0.5,0
+2023,2,7,"Anton Guijarro, D","Erigaisi, A",0,0
+2023,2,8,"Melkumyan, H","Maghsoodloo, P",0.5,0
+2023,2,9,"Sevian, S","Aravindh, C",0.5,0
+2023,2,10,"Najer, E","Martirosyan, H",0.5,0
+2023,2,11,"Fedoseev, V","L'Ami, E",0,0
+2023,2,12,"Huschenbeth, N","Sargissian, G",0.5,0
+2023,2,13,"Tabatabaei, M","Kuybokarov, T",0.5,0
+2023,2,14,"Jumabayev, R","Esipenko, A",0,0
+2023,2,15,"Sarana, A","Royal, S",1,0
+2023,2,16,"Zhalmakhanov, R","Amin, B",1,0
+2023,2,17,"Sadhwani, R","Nakamura, H",0.5,0
+2023,2,18,"Firouzja, A","Mamedov, R",1,0
+2023,2,19,"Svane, R","Giri, A",0,0
+2023,2,20,"Gukesh, D","Ponomariov, R",0.5,0
+2023,2,21,"Murzin, V","Praggnanandhaa, R",0.5,0
+2023,2,22,"Vachier Lagrave, M","Durarbayli, V",0.5,0
+2023,2,23,"Chopra, A","Keymer, V",0.5,0
+2023,2,24,"Tari, A","Harikrishna, P",1,0
+2023,2,25,"Vitiugov, N","Gledura, B",1,0
+2023,2,26,"Van Foreest, J","Ter Sahakyan, S",0,0
+2023,2,27,"Henriquez Villagra, C","Deac, B",0,0
+2023,2,28,"Karthikeyan, M","Shankland, S",0,0
+2023,2,29,"Artemiev, V","Mendonca, L",0.5,0
+2023,2,30,"Nihal, Sarin","Suleymanli, A",0.5,0
+2023,2,31,"Nguyen, T","Xiong, J",0.5,0
+2023,2,32,"Akobian, V","Grandelius, N",0,0
+2023,2,33,"Abasov, N","Iturrizaga Bonelli, E",1,0
+2023,2,34,"Mareco, S","Shevchenko, K",0.5,0
+2023,2,35,"Maurizzi, M","Bluebaum, M",1,0
+2023,2,36,"Wojtaszek, R","Kozak, A",0.5,0
+2023,2,37,"Volokitin, A","Fier, A",1,0
+2023,2,38,"Korobov, A","Gurel, E",1,0
+2023,2,39,"Samunenkov, I","Sindarov, J",0,0
+2023,2,40,"Vokhidov, S","Ivanchuk, V",0.5,0
+2023,2,41,"Bartel, M","Lazavik, D",0.5,0
+2023,2,42,"Vidit, S","Gupta, A",1,0
+2023,2,43,"Navara, D","Bachmann, A",1,0
+2023,2,44,"Sanal, V","Donchenko, A",0.5,0
+2023,2,45,"Matlakov, M","Petrosyan, M",0.5,0
+2023,2,46,"Wagner, D","Pichot, A",0,0
+2023,2,47,"Santos Latasa, J","Mishra, A",0.5,0
+2023,2,48,"Amar, E","Saric, I",0.5,0
+2023,2,49,"Yilmaz, M","Dardha, D",0.5,0
+2023,2,50,"Parligras, M","Warmerdam, M",0.5,0
+2023,2,51,"Idani, P","Adhiban, B",1,0
+2023,2,52,"Fawzy, A","Kollars, D",0,0
+2023,2,53,"Rodrigue-Lemieux, S","Sargsyan, S",0.5,0
+2023,2,54,"Svane, F","Krasenkow, M",1,0
+2023,2,55,"Kuzubov, Y","Greenfeld, A",0.5,0
+2023,2,56,"Wu, L","Theodorou, N",0.5,0
+2023,2,57,"Yakubboev, N","Kolbus, D",1,0
+2023,3,1,"L'Ami, E","Caruana, F",0.5,0
+2023,3,2,"Erigaisi, A","Sarana, A",0.5,0
+2023,3,3,"Esipenko, A","Predke, A",0.5,0
+2023,3,4,"Firouzja, A","Zhalmakhanov, R",0.5,0
+2023,3,5,"Giri, A","Bacrot, E",0.5,0
+2023,3,6,"Rapport, R","Volokitin, A",0.5,0
+2023,3,7,"Sindarov, J","Aronian, L",1,0
+2023,3,8,"Cheparinov, I","Yu, Y",0.5,0
+2023,3,9,"Shirov, A","Abdusattorov, N",0.5,0
+2023,3,10,"Narayanan, S L","Vitiugov, N",0.5,0
+2023,3,11,"Maghsoodloo, P","Korobov, A",0.5,0
+2023,3,12,"Deac, B","Melkumyan, H",0.5,0
+2023,3,13,"Ter Sahakyan, S","Sevian, S",0,0
+2023,3,14,"Shankland, S","Najer, E",0.5,0
+2023,3,15,"Martirosyan, H","Tari, A",0.5,0
+2023,3,16,"Grandelius, N","Huschenbeth, N",0.5,0
+2023,3,17,"Sargissian, G","Maurizzi, M",0,0
+2023,3,18,"Aravindh, C","Tabatabaei, M",0.5,0
+2023,3,19,"Kuybokarov, T","Abasov, N",0.5,0
+2023,3,20,"Nakamura, H","Chopra, A",1,0
+2023,3,21,"Pichot, A","Gukesh, D",0.5,0
+2023,3,22,"Praggnanandhaa, R","Sadhwani, R",0.5,0
+2023,3,23,"Ponomariov, R","Vachier Lagrave, M",0.5,0
+2023,3,24,"Duda, J","Murzin, V",1,0
+2023,3,25,"Keymer, V","Idani, P",1,0
+2023,3,26,"Kollars, D","Vidit, S",0,0
+2023,3,27,"Svane, F","Artemiev, V",0,0
+2023,3,28,"Durarbayli, V","Nihal, Sarin",0.5,0
+2023,3,29,"Xiong, J","Yakubboev, N",0.5,0
+2023,3,30,"Mendonca, L","Fedoseev, V",0,0
+2023,3,31,"Suleymanli, A","Navara, D",0.5,0
+2023,3,32,"Amin, B","Nguyen, T",0.5,0
+2023,3,33,"Shevchenko, K","Jumabayev, R",0,0
+2023,3,34,"Lazavik, D","Wojtaszek, R",0,0
+2023,3,35,"Niemann, H","Vokhidov, S",1,0
+2023,3,36,"Kozak, A","Anton Guijarro, D",0.5,0
+2023,3,37,"Ivanchuk, V","Mareco, S",0.5,0
+2023,3,38,"Royal, S","Bartel, M",0.5,0
+2023,3,39,"Harikrishna, P","Karthikeyan, M",0.5,0
+2023,3,40,"Theodorou, N","Van Foreest, J",0.5,0
+2023,3,41,"Donchenko, A","Akobian, V",1,0
+2023,3,42,"Iturrizaga Bonelli, E","Matlakov, M",0,0
+2023,3,43,"Bluebaum, M","Sanal, V",1,0
+2023,3,44,"Petrosyan, M","Santos Latasa, J",1,0
+2023,3,45,"Saric, I","Parligras, M",1,0
+2023,3,46,"Mishra, A","Svane, R",0.5,0
+2023,3,47,"Mamedov, R","Amar, E",0.5,0
+2023,3,48,"Fier, A","Yilmaz, M",0,0
+2023,3,49,"Warmerdam, M","Samunenkov, I",0.5,0
+2023,3,50,"Gledura, B","Rodrigue-Lemieux, S",0,0
+2023,3,51,"Sargsyan, S","Wu, L",1,0
+2023,3,52,"Dardha, D","Henriquez Villagra, C",1,0
+2023,3,53,"Gurel, E","Kuzubov, Y",0,0
+2023,3,54,"Greenfeld, A","Gupta, A",0.5,0
+2023,3,55,"Bachmann, A","Fawzy, A",0.5,0
+2023,3,56,"Krasenkow, M","Wagner, D",0.5,0
+2023,3,57,"Adhiban, B","Kolbus, D",0.5,0
+2023,4,1,"Caruana, F","Sindarov, J",0.5,0
+2023,4,2,"Predke, A","Erigaisi, A",0.5,0
+2023,4,3,"Sevian, S","L'Ami, E",0.5,0
+2023,4,4,"Maurizzi, M","Esipenko, A",0,0
+2023,4,5,"Sarana, A","Zhalmakhanov, R",0.5,0
+2023,4,6,"Tabatabaei, M","Nakamura, H",0,0
+2023,4,7,"Abasov, N","Firouzja, A",0,0
+2023,4,8,"Wojtaszek, R","Giri, A",0.5,0
+2023,4,9,"Niemann, H","Rapport, R",1,0
+2023,4,10,"Bacrot, E","Duda, J",0.5,0
+2023,4,11,"Yu, Y","Narayanan, S L",1,0
+2023,4,12,"Volokitin, A","Keymer, V",0,0
+2023,4,13,"Abdusattorov, N","Cheparinov, I",0.5,0
+2023,4,14,"Vidit, S","Shirov, A",1,0
+2023,4,15,"Vitiugov, N","Aravindh, C",0.5,0
+2023,4,16,"Najer, E","Maghsoodloo, P",1,0
+2023,4,17,"Korobov, A","Deac, B",0.5,0
+2023,4,18,"Melkumyan, H","Shankland, S",0.5,0
+2023,4,19,"Artemiev, V","Huschenbeth, N",1,0
+2023,4,20,"Jumabayev, R","Martirosyan, H",1,0
+2023,4,21,"Fedoseev, V","Kuybokarov, T",0.5,0
+2023,4,22,"Tari, A","Grandelius, N",0.5,0
+2023,4,23,"Gukesh, D","Saric, I",0.5,0
+2023,4,24,"Aronian, L","Ponomariov, R",0.5,0
+2023,4,25,"Yilmaz, M","Praggnanandhaa, R",0.5,0
+2023,4,26,"Vachier Lagrave, M","Sargsyan, S",0.5,0
+2023,4,27,"Nihal, Sarin","Ter Sahakyan, S",1,0
+2023,4,28,"Sadhwani, R","Xiong, J",0.5,0
+2023,4,29,"Navara, D","Durarbayli, V",0.5,0
+2023,4,30,"Kuzubov, Y","Sargissian, G",1,0
+2023,4,31,"Yakubboev, N","Amin, B",1,0
+2023,4,32,"Nguyen, T","Donchenko, A",1,0
+2023,4,33,"Matlakov, M","Suleymanli, A",0.5,0
+2023,4,34,"Mareco, S","Bluebaum, M",0.5,0
+2023,4,35,"Anton Guijarro, D","Petrosyan, M",0.5,0
+2023,4,36,"Dardha, D","Ivanchuk, V",0.5,0
+2023,4,37,"Bartel, M","Kozak, A",1,0
+2023,4,38,"Rodrigue-Lemieux, S","Pichot, A",0.5,0
+2023,4,39,"Harikrishna, P","Royal, S",1,0
+2023,4,40,"Van Foreest, J","Svane, F",0,0
+2023,4,41,"Karthikeyan, M","Shevchenko, K",0.5,0
+2023,4,42,"Svane, R","Mendonca, L",1,0
+2023,4,43,"Vokhidov, S","Mamedov, R",0.5,0
+2023,4,44,"Amar, E","Warmerdam, M",1,0
+2023,4,45,"Chopra, A","Theodorou, N",0.5,0
+2023,4,46,"Idani, P","Mishra, A",0.5,0
+2023,4,47,"Samunenkov, I","Kollars, D",0,0
+2023,4,48,"Murzin, V","Greenfeld, A",1,0
+2023,4,49,"Santos Latasa, J","Lazavik, D",0.5,0
+2023,4,50,"Parligras, M","Gledura, B",0.5,0
+2023,4,51,"Henriquez Villagra, C","Fier, A",0.5,0
+2023,4,52,"Fawzy, A","Iturrizaga Bonelli, E",1,0
+2023,4,53,"Gupta, A","Adhiban, B",1,0
+2023,4,54,"Bachmann, A","Krasenkow, M",0.5,0
+2023,4,55,"Sanal, V","Gurel, E",0.5,0
+2023,4,56,"Wagner, D","Wu, L",1,0
+2023,4,57,"Kolbus, D","Akobian, V",0,0
+2023,5,1,"Esipenko, A","Caruana, F",0.5,0
+2023,5,2,"Nakamura, H","Sarana, A",1,0
+2023,5,3,"Firouzja, A","Niemann, H",0.5,0
+2023,5,4,"Sindarov, J","Yu, Y",0.5,0
+2023,5,5,"Keymer, V","Predke, A",0.5,0
+2023,5,6,"Najer, E","Vidit, S",0.5,0
+2023,5,7,"Erigaisi, A","Jumabayev, R",1,0
+2023,5,8,"Zhalmakhanov, R","Sevian, S",0.5,0
+2023,5,9,"L'Ami, E","Artemiev, V",0.5,0
+2023,5,10,"Giri, A","Korobov, A",0.5,0
+2023,5,11,"Duda, J","Bartel, M",0.5,0
+2023,5,12,"Melkumyan, H","Abdusattorov, N",0.5,0
+2023,5,13,"Cheparinov, I","Vitiugov, N",0.5,0
+2023,5,14,"Deac, B","Kuzubov, Y",0.5,0
+2023,5,15,"Shankland, S","Tari, A",1,0
+2023,5,16,"Aravindh, C","Nihal, Sarin",0.5,0
+2023,5,17,"Nguyen, T","Fedoseev, V",0.5,0
+2023,5,18,"Grandelius, N","Yakubboev, N",0,0
+2023,5,19,"Kuybokarov, T","Bacrot, E",0.5,0
+2023,5,20,"Maurizzi, M","Wojtaszek, R",0,0
+2023,5,21,"Narayanan, S L","Gukesh, D",1,0
+2023,5,22,"Rapport, R","Svane, R",1,0
+2023,5,23,"Pichot, A","Aronian, L",0.5,0
+2023,5,24,"Praggnanandhaa, R","Mareco, S",0.5,0
+2023,5,25,"Saric, I","Vachier Lagrave, M",1,0
+2023,5,26,"Ponomariov, R","Harikrishna, P",0.5,0
+2023,5,27,"Maghsoodloo, P","Sadhwani, R",1,0
+2023,5,28,"Martirosyan, H","Yilmaz, M",0,0
+2023,5,29,"Xiong, J","Murzin, V",0.5,0
+2023,5,30,"Kollars, D","Navara, D",0.5,0
+2023,5,31,"Sargsyan, S","Tabatabaei, M",0.5,0
+2023,5,32,"Svane, F","Abasov, N",0.5,0
+2023,5,33,"Durarbayli, V","Matlakov, M",0.5,0
+2023,5,34,"Bluebaum, M","Dardha, D",1,0
+2023,5,35,"Huschenbeth, N","Volokitin, A",1,0
+2023,5,36,"Shirov, A","Amar, E",1,0
+2023,5,37,"Suleymanli, A","Anton Guijarro, D",0.5,0
+2023,5,38,"Ivanchuk, V","Rodrigue-Lemieux, S",0,0
+2023,5,39,"Petrosyan, M","Sargissian, G",0.5,0
+2023,5,40,"Amin, B","Gupta, A",0.5,0
+2023,5,41,"Donchenko, A","Mishra, A",0,0
+2023,5,42,"Shevchenko, K","Wagner, D",0.5,0
+2023,5,43,"Akobian, V","Mamedov, R",0.5,0
+2023,5,44,"Kozak, A","Chopra, A",0,0
+2023,5,45,"Lazavik, D","Idani, P",0.5,0
+2023,5,46,"Theodorou, N","Vokhidov, S",0.5,0
+2023,5,47,"Ter Sahakyan, S","Fawzy, A",1,0
+2023,5,48,"Royal, S","Karthikeyan, M",0.5,0
+2023,5,49,"Fier, A","Van Foreest, J",0,0
+2023,5,50,"Krasenkow, M","Santos Latasa, J",0,0
+2023,5,51,"Warmerdam, M","Sanal, V",1,0
+2023,5,52,"Gledura, B","Samunenkov, I",1,0
+2023,5,53,"Gurel, E","Henriquez Villagra, C",0.5,0
+2023,5,54,"Mendonca, L","Parligras, M",0.5,0
+2023,5,55,"Greenfeld, A","Bachmann, A",0,0
+2023,5,56,"Iturrizaga Bonelli, E","Kolbus, D",1,0
+2023,5,57,"Wu, L","Adhiban, B",0,0
+2023,6,1,"Esipenko, A","Nakamura, H",0.5,0
+2023,6,2,"Yu, Y","Erigaisi, A",0.5,0
+2023,6,3,"Caruana, F","Najer, E",1,0
+2023,6,4,"Artemiev, V","Firouzja, A",0.5,0
+2023,6,5,"Yakubboev, N","Keymer, V",0.5,0
+2023,6,6,"Vidit, S","Niemann, H",1,0
+2023,6,7,"Sevian, S","Sindarov, J",0,0
+2023,6,8,"Predke, A","Shankland, S",1,0
+2023,6,9,"Wojtaszek, R","L'Ami, E",1,0
+2023,6,10,"Zhalmakhanov, R","Giri, A",0.5,0
+2023,6,11,"Shirov, A","Rapport, R",0.5,0
+2023,6,12,"Yilmaz, M","Duda, J",0.5,0
+2023,6,13,"Abdusattorov, N","Aravindh, C",0.5,0
+2023,6,14,"Vitiugov, N","Melkumyan, H",0.5,0
+2023,6,15,"Bartel, M","Maghsoodloo, P",0.5,0
+2023,6,16,"Jumabayev, R","Deac, B",0,0
+2023,6,17,"Nihal, Sarin","Narayanan, S L",0.5,0
+2023,6,18,"Fedoseev, V","Saric, I",1,0
+2023,6,19,"Sarana, A","Nguyen, T",1,0
+2023,6,20,"Bacrot, E","Huschenbeth, N",1,0
+2023,6,21,"Kuzubov, Y","Bluebaum, M",1,0
+2023,6,22,"Rodrigue-Lemieux, S","Cheparinov, I",0.5,0
+2023,6,23,"Korobov, A","Kuybokarov, T",1,0
+2023,6,24,"Aronian, L","Kollars, D",1,0
+2023,6,25,"Sargsyan, S","Praggnanandhaa, R",0.5,0
+2023,6,26,"Chopra, A","Harikrishna, P",0.5,0
+2023,6,27,"Tari, A","Xiong, J",1,0
+2023,6,28,"Murzin, V","Grandelius, N",0.5,0
+2023,6,29,"Navara, D","Svane, F",0,0
+2023,6,30,"Tabatabaei, M","Durarbayli, V",0.5,0
+2023,6,31,"Abasov, N","Petrosyan, M",0.5,0
+2023,6,32,"Matlakov, M","Ter Sahakyan, S",0,0
+2023,6,33,"Anton Guijarro, D","Maurizzi, M",1,0
+2023,6,34,"Mareco, S","Pichot, A",0.5,0
+2023,6,35,"Mishra, A","Ponomariov, R",0.5,0
+2023,6,36,"Gukesh, D","Suleymanli, A",0,0
+2023,6,37,"Vachier Lagrave, M","Idani, P",1,0
+2023,6,38,"Van Foreest, J","Gledura, B",0,0
+2023,6,39,"Karthikeyan, M","Martirosyan, H",0.5,0
+2023,6,40,"Sargissian, G","Theodorou, N",0.5,0
+2023,6,41,"Bachmann, A","Amin, B",0.5,0
+2023,6,42,"Gupta, A","Shevchenko, K",1,0
+2023,6,43,"Volokitin, A","Wagner, D",0.5,0
+2023,6,44,"Akobian, V","Ivanchuk, V",0.5,0
+2023,6,45,"Santos Latasa, J","Dardha, D",0.5,0
+2023,6,46,"Svane, R","Amar, E",1,0
+2023,6,47,"Sadhwani, R","Lazavik, D",1,0
+2023,6,48,"Mamedov, R","Royal, S",1,0
+2023,6,49,"Vokhidov, S","Warmerdam, M",0.5,0
+2023,6,50,"Parligras, M","Donchenko, A",0.5,0
+2023,6,51,"Henriquez Villagra, C","Kozak, A",0.5,0
+2023,6,52,"Fawzy, A","Mendonca, L",0.5,0
+2023,6,53,"Adhiban, B","Iturrizaga Bonelli, E",1,0
+2023,6,54,"Fier, A","Gurel, E",0.5,0
+2023,6,55,"Sanal, V","Greenfeld, A",1,0
+2023,6,56,"Samunenkov, I","Krasenkow, M",1,0
+2023,6,57,"Kolbus, D","Wu, L",0,0
+2023,7,1,"Wojtaszek, R","Caruana, F",0.5,0
+2023,7,2,"Nakamura, H","Predke, A",0.5,0
+2023,7,3,"Sindarov, J","Vidit, S",0,0
+2023,7,4,"Erigaisi, A","Esipenko, A",0.5,0
+2023,7,5,"Firouzja, A","Sarana, A",0.5,0
+2023,7,6,"Bacrot, E","Yu, Y",1,0
+2023,7,7,"Keymer, V","Korobov, A",1,0
+2023,7,8,"Deac, B","Yakubboev, N",1,0
+2023,7,9,"Kuzubov, Y","Artemiev, V",1,0
+2023,7,10,"Fedoseev, V","Zhalmakhanov, R",1,0
+2023,7,11,"Giri, A","Anton Guijarro, D",0.5,0
+2023,7,12,"Rapport, R","Bartel, M",1,0
+2023,7,13,"Narayanan, S L","Aronian, L",0,0
+2023,7,14,"Duda, J","Melkumyan, H",1,0
+2023,7,15,"Najer, E","Abdusattorov, N",0.5,0
+2023,7,16,"L'Ami, E","Vitiugov, N",0,0
+2023,7,17,"Maghsoodloo, P","Aravindh, C",1,0
+2023,7,18,"Suleymanli, A","Sevian, S",0,0
+2023,7,19,"Shankland, S","Yilmaz, M",0.5,0
+2023,7,20,"Svane, F","Nihal, Sarin",0.5,0
+2023,7,21,"Niemann, H","Rodrigue-Lemieux, S",1,0
+2023,7,22,"Cheparinov, I","Tari, A",1,0
+2023,7,23,"Ter Sahakyan, S","Shirov, A",1,0
+2023,7,24,"Praggnanandhaa, R","Gupta, A",1,0
+2023,7,25,"Nguyen, T","Vachier Lagrave, M",0,0
+2023,7,26,"Harikrishna, P","Murzin, V",0.5,0
+2023,7,27,"Grandelius, N","Chopra, A",0.5,0
+2023,7,28,"Gledura, B","Tabatabaei, M",1,0
+2023,7,29,"Durarbayli, V","Abasov, N",0.5,0
+2023,7,30,"Bluebaum, M","Sargsyan, S",0.5,0
+2023,7,31,"Pichot, A","Mishra, A",1,0
+2023,7,32,"Saric, I","Mareco, S",1,0
+2023,7,33,"Huschenbeth, N","Svane, R",1,0
+2023,7,34,"Ponomariov, R","Jumabayev, R",0,0
+2023,7,35,"Petrosyan, M","Sadhwani, R",1,0
+2023,7,36,"Kuybokarov, T","Mamedov, R",0.5,0
+2023,7,37,"Martirosyan, H","Bachmann, A",0.5,0
+2023,7,38,"Xiong, J","Akobian, V",0.5,0
+2023,7,39,"Theodorou, N","Navara, D",0.5,0
+2023,7,40,"Kollars, D","Sargissian, G",0,0
+2023,7,41,"Amin, B","Vokhidov, S",0.5,0
+2023,7,42,"Wagner, D","Matlakov, M",0,0
+2023,7,43,"Dardha, D","Volokitin, A",0,0
+2023,7,44,"Ivanchuk, V","Karthikeyan, M",0.5,0
+2023,7,45,"Maurizzi, M","Santos Latasa, J",1,0
+2023,7,46,"Warmerdam, M","Adhiban, B",1,0
+2023,7,47,"Amar, E","Gukesh, D",0,0
+2023,7,48,"Kozak, A","Van Foreest, J",0,0
+2023,7,49,"Donchenko, A","Fawzy, A",0.5,0
+2023,7,50,"Shevchenko, K","Parligras, M",0.5,0
+2023,7,51,"Idani, P","Samunenkov, I",0.5,0
+2023,7,52,"Lazavik, D","Henriquez Villagra, C",0.5,0
+2023,7,53,"Mendonca, L","Gurel, E",0.5,0
+2023,7,54,"Royal, S","Sanal, V",1,0
+2023,7,55,"Iturrizaga Bonelli, E","Fier, A",1,0
+2023,7,56,"Wu, L","Krasenkow, M",0.5,0
+2023,7,57,"Greenfeld, A","Kolbus, D",1,0
+2023,8,1,"Vidit, S","Nakamura, H",0.5,0
+2023,8,2,"Caruana, F","Bacrot, E",1,0
+2023,8,3,"Esipenko, A","Keymer, V",1,0
+2023,8,4,"Erigaisi, A","Kuzubov, Y",0.5,0
+2023,8,5,"Deac, B","Wojtaszek, R",1,0
+2023,8,6,"Predke, A","Fedoseev, V",0.5,0
+2023,8,7,"Sevian, S","Firouzja, A",1,0
+2023,8,8,"Sarana, A","Rapport, R",1,0
+2023,8,9,"Aronian, L","Niemann, H",0.5,0
+2023,8,10,"Cheparinov, I","Duda, J",1,0
+2023,8,11,"Vitiugov, N","Sindarov, J",0.5,0
+2023,8,12,"Ter Sahakyan, S","Maghsoodloo, P",0,0
+2023,8,13,"Yilmaz, M","Giri, A",0.5,0
+2023,8,14,"Yakubboev, N","Praggnanandhaa, R",0.5,0
+2023,8,15,"Vachier Lagrave, M","Pichot, A",1,0
+2023,8,16,"Yu, Y","Najer, E",0.5,0
+2023,8,17,"Abdusattorov, N","Saric, I",0.5,0
+2023,8,18,"Zhalmakhanov, R","Shankland, S",0.5,0
+2023,8,19,"Artemiev, V","Gledura, B",0.5,0
+2023,8,20,"Nihal, Sarin","Huschenbeth, N",1,0
+2023,8,21,"Korobov, A","Petrosyan, M",0.5,0
+2023,8,22,"Anton Guijarro, D","Svane, F",0.5,0
+2023,8,23,"Jumabayev, R","Harikrishna, P",0.5,0
+2023,8,24,"Mamedov, R","Grandelius, N",1,0
+2023,8,25,"Sargissian, G","Warmerdam, M",0.5,0
+2023,8,26,"Abasov, N","Sargsyan, S",0,0
+2023,8,27,"Matlakov, M","L'Ami, E",0.5,0
+2023,8,28,"Chopra, A","Bluebaum, M",0.5,0
+2023,8,29,"Volokitin, A","Durarbayli, V",0.5,0
+2023,8,30,"Murzin, V","Shirov, A",0,0
+2023,8,31,"Bartel, M","Suleymanli, A",0.5,0
+2023,8,32,"Tari, A","Narayanan, S L",0.5,0
+2023,8,33,"Melkumyan, H","Kuybokarov, T",0.5,0
+2023,8,34,"Aravindh, C","Maurizzi, M",1,0
+2023,8,35,"Rodrigue-Lemieux, S","Van Foreest, J",0,0
+2023,8,36,"Gukesh, D","Theodorou, N",0.5,0
+2023,8,37,"Gupta, A","Martirosyan, H",0.5,0
+2023,8,38,"Mareco, S","Xiong, J",0,0
+2023,8,39,"Navara, D","Nguyen, T",1,0
+2023,8,40,"Tabatabaei, M","Karthikeyan, M",1,0
+2023,8,41,"Mishra, A","Amin, B",0.5,0
+2023,8,42,"Bachmann, A","Ivanchuk, V",1,0
+2023,8,43,"Svane, R","Akobian, V",0.5,0
+2023,8,44,"Vokhidov, S","Ponomariov, R",0.5,0
+2023,8,45,"Sadhwani, R","Royal, S",0.5,0
+2023,8,46,"Adhiban, B","Donchenko, A",0.5,0
+2023,8,47,"Fawzy, A","Shevchenko, K",0,0
+2023,8,48,"Santos Latasa, J","Iturrizaga Bonelli, E",0.5,0
+2023,8,49,"Idani, P","Dardha, D",0.5,0
+2023,8,50,"Gurel, E","Kollars, D",0.5,0
+2023,8,51,"Henriquez Villagra, C","Parligras, M",0,0
+2023,8,52,"Samunenkov, I","Mendonca, L",0.5,0
+2023,8,53,"Wagner, D","Lazavik, D",0.5,0
+2023,8,54,"Sanal, V","Kozak, A",0.5,0
+2023,8,55,"Wu, L","Greenfeld, A",1,0
+2023,8,56,"Amar, E","Fier, A",0.5,0
+2023,8,57,"Krasenkow, M","Kolbus, D",1,0
+2023,9,1,"Caruana, F","Deac, B",0.5,0
+2023,9,2,"Vidit, S","Esipenko, A",0.5,0
+2023,9,3,"Nakamura, H","Cheparinov, I",1,0
+2023,9,4,"Fedoseev, V","Erigaisi, A",0.5,0
+2023,9,5,"Maghsoodloo, P","Sarana, A",1,0
+2023,9,6,"Kuzubov, Y","Sevian, S",0.5,0
+2023,9,7,"Bacrot, E","Predke, A",0.5,0
+2023,9,8,"Wojtaszek, R","Aronian, L",0.5,0
+2023,9,9,"Sindarov, J","Vachier Lagrave, M",0.5,0
+2023,9,10,"Keymer, V","Nihal, Sarin",1,0
+2023,9,11,"Niemann, H","Vitiugov, N",0.5,0
+2023,9,12,"Firouzja, A","Aravindh, C",0.5,0
+2023,9,13,"Giri, A","Mamedov, R",1,0
+2023,9,14,"Rapport, R","Ter Sahakyan, S",0,0
+2023,9,15,"Praggnanandhaa, R","Jumabayev, R",1,0
+2023,9,16,"Duda, J","Zhalmakhanov, R",1,0
+2023,9,17,"Saric, I","Yu, Y",0.5,0
+2023,9,18,"Gledura, B","Abdusattorov, N",0,0
+2023,9,19,"Shankland, S","Yakubboev, N",0,0
+2023,9,20,"Najer, E","Artemiev, V",0.5,0
+2023,9,21,"Svane, F","Korobov, A",0,0
+2023,9,22,"Shirov, A","Yilmaz, M",0.5,0
+2023,9,23,"Sargsyan, S","Anton Guijarro, D",0,0
+2023,9,24,"Petrosyan, M","Xiong, J",1,0
+2023,9,25,"Harikrishna, P","Melkumyan, H",1,0
+2023,9,26,"Van Foreest, J","Chopra, A",0.5,0
+2023,9,27,"Pichot, A","Navara, D",0.5,0
+2023,9,28,"L'Ami, E","Sargissian, G",0.5,0
+2023,9,29,"Warmerdam, M","Tabatabaei, M",0,0
+2023,9,30,"Huschenbeth, N","Matlakov, M",0,0
+2023,9,31,"Bluebaum, M","Tari, A",0.5,0
+2023,9,32,"Suleymanli, A","Volokitin, A",0.5,0
+2023,9,33,"Durarbayli, V","Bartel, M",0,0
+2023,9,34,"Narayanan, S L","Bachmann, A",1,0
+2023,9,35,"Kuybokarov, T","Gukesh, D",1,0
+2023,9,36,"Martirosyan, H","Theodorou, N",0.5,0
+2023,9,37,"Grandelius, N","Mishra, A",0.5,0
+2023,9,38,"Amin, B","Rodrigue-Lemieux, S",0.5,0
+2023,9,39,"Akobian, V","Abasov, N",0.5,0
+2023,9,40,"Shevchenko, K","Vokhidov, S",1,0
+2023,9,41,"Parligras, M","Svane, R",0.5,0
+2023,9,42,"Ponomariov, R","Gupta, A",1,0
+2023,9,43,"Maurizzi, M","Sadhwani, R",0,0
+2023,9,44,"Royal, S","Murzin, V",0,0
+2023,9,45,"Donchenko, A","Wagner, D",0.5,0
+2023,9,46,"Ivanchuk, V","Gurel, E",1,0
+2023,9,47,"Karthikeyan, M","Santos Latasa, J",0.5,0
+2023,9,48,"Iturrizaga Bonelli, E","Idani, P",0.5,0
+2023,9,49,"Kollars, D","Adhiban, B",1,0
+2023,9,50,"Mendonca, L","Wu, L",1,0
+2023,9,51,"Nguyen, T","Samunenkov, I",0.5,0
+2023,9,52,"Dardha, D","Mareco, S",0.5,0
+2023,9,53,"Lazavik, D","Sanal, V",0.5,0
+2023,9,54,"Krasenkow, M","Henriquez Villagra, C",1,0
+2023,9,55,"Kozak, A","Amar, E",1,0
+2023,9,56,"Kolbus, D","Fawzy, A",0.5,0
+2023,9,57,"Fier, A","Greenfeld, A",0,0
+2023,10,1,"Nakamura, H","Caruana, F",1,0
+2023,10,2,"Deac, B","Vidit, S",0,0
+2023,10,3,"Esipenko, A","Maghsoodloo, P",1,0
+2023,10,4,"Keymer, V","Fedoseev, V",1,0
+2023,10,5,"Sevian, S","Erigaisi, A",0,0
+2023,10,6,"Predke, A","Kuzubov, Y",1,0
+2023,10,7,"Niemann, H","Giri, A",0,0
+2023,10,8,"Aronian, L","Ter Sahakyan, S",0.5,0
+2023,10,9,"Korobov, A","Praggnanandhaa, R",0.5,0
+2023,10,10,"Vachier Lagrave, M","Wojtaszek, R",0.5,0
+2023,10,11,"Anton Guijarro, D","Duda, J",0.5,0
+2023,10,12,"Abdusattorov, N","Sindarov, J",0.5,0
+2023,10,13,"Vitiugov, N","Petrosyan, M",1,0
+2023,10,14,"Sarana, A","Cheparinov, I",0.5,0
+2023,10,15,"Yakubboev, N","Bacrot, E",0.5,0
+2023,10,16,"Bartel, M","Firouzja, A",0.5,0
+2023,10,17,"Yu, Y","Kuybokarov, T",0.5,0
+2023,10,18,"Aravindh, C","Harikrishna, P",0.5,0
+2023,10,19,"Artemiev, V","Shirov, A",1,0
+2023,10,20,"Nihal, Sarin","Najer, E",0.5,0
+2023,10,21,"Tabatabaei, M","Narayanan, S L",0.5,0
+2023,10,22,"Matlakov, M","Saric, I",0.5,0
+2023,10,23,"Yilmaz, M","Shevchenko, K",0.5,0
+2023,10,24,"Mamedov, R","Rapport, R",0.5,0
+2023,10,25,"Van Foreest, J","Sargsyan, S",0,0
+2023,10,26,"Chopra, A","Shankland, S",0.5,0
+2023,10,27,"Navara, D","Gledura, B",0.5,0
+2023,10,28,"Sargissian, G","Svane, F",0.5,0
+2023,10,29,"Murzin, V","Bluebaum, M",0.5,0
+2023,10,30,"Volokitin, A","L'Ami, E",1,0
+2023,10,31,"Jumabayev, R","Pichot, A",0.5,0
+2023,10,32,"Tari, A","Ponomariov, R",0.5,0
+2023,10,33,"Sadhwani, R","Suleymanli, A",0.5,0
+2023,10,34,"Zhalmakhanov, R","Martirosyan, H",0.5,0
+2023,10,35,"Xiong, J","Durarbayli, V",0.5,0
+2023,10,36,"Theodorou, N","Grandelius, N",0.5,0
+2023,10,37,"Akobian, V","Amin, B",0,0
+2023,10,38,"Abasov, N","Mendonca, L",0.5,0
+2023,10,39,"Mishra, A","Ivanchuk, V",1,0
+2023,10,40,"Melkumyan, H","Huschenbeth, N",0.5,0
+2023,10,41,"Svane, R","Bachmann, A",0,0
+2023,10,42,"Rodrigue-Lemieux, S","Warmerdam, M",1,0
+2023,10,43,"Parligras, M","Nguyen, T",0,0
+2023,10,44,"Gukesh, D","Dardha, D",0.5,0
+2023,10,45,"Vokhidov, S","Donchenko, A",1,0
+2023,10,46,"Santos Latasa, J","Kozak, A",0.5,0
+2023,10,47,"Idani, P","Maurizzi, M",1,0
+2023,10,48,"Wagner, D","Iturrizaga Bonelli, E",0.5,0
+2023,10,49,"Karthikeyan, M","Lazavik, D",0.5,0
+2023,10,50,"Gupta, A","Krasenkow, M",0,0
+2023,10,51,"Mareco, S","Royal, S",0.5,0
+2023,10,52,"Adhiban, B","Samunenkov, I",1,0
+2023,10,53,"Sanal, V","Wu, L",0.5,0
+2023,10,54,"Gurel, E","Fawzy, A",1,0
+2023,10,55,"Greenfeld, A","Amar, E",1,0
+2023,10,56,"Henriquez Villagra, C","Kolbus, D",1,0
+2023,10,57,"Fier, A","Kollars, D",1,1
+2023,11,1,"Erigaisi, A","Nakamura, H",0.5,0
+2023,11,2,"Vidit, S","Predke, A",1,0
+2023,11,3,"Giri, A","Esipenko, A",1,0
+2023,11,4,"Caruana, F","Keymer, V",0.5,0
+2023,11,5,"Maghsoodloo, P","Vitiugov, N",1,0
+2023,11,6,"Praggnanandhaa, R","Deac, B",1,0
+2023,11,7,"Bacrot, E","Aronian, L",0.5,0
+2023,11,8,"Cheparinov, I","Vachier Lagrave, M",0.5,0
+2023,11,9,"Duda, J","Korobov, A",1,0
+2023,11,10,"Kuzubov, Y","Abdusattorov, N",0,0
+2023,11,11,"Wojtaszek, R","Sevian, S",0.5,0
+2023,11,12,"Sindarov, J","Artemiev, V",1,0
+2023,11,13,"Fedoseev, V","Anton Guijarro, D",0.5,0
+2023,11,14,"Ter Sahakyan, S","Sarana, A",0.5,0
+2023,11,15,"Firouzja, A","Yakubboev, N",0.5,0
+2023,11,16,"Aravindh, C","Yu, Y",0.5,0
+2023,11,17,"Harikrishna, P","Yilmaz, M",0,0
+2023,11,18,"Saric, I","Nihal, Sarin",0.5,0
+2023,11,19,"Najer, E","Tabatabaei, M",0.5,0
+2023,11,20,"Narayanan, S L","Matlakov, M",0.5,0
+2023,11,21,"Sargsyan, S","Niemann, H",0.5,0
+2023,11,22,"Petrosyan, M","Volokitin, A",0.5,0
+2023,11,23,"Kuybokarov, T","Bartel, M",0.5,0
+2023,11,24,"Rapport, R","Chopra, A",1,0
+2023,11,25,"Shankland, S","Murzin, V",0.5,0
+2023,11,26,"Ponomariov, R","Navara, D",0.5,0
+2023,11,27,"Gledura, B","Sargissian, G",0.5,0
+2023,11,28,"Amin, B","Jumabayev, R",1,0
+2023,11,29,"Shevchenko, K","Mishra, A",0.5,0
+2023,11,30,"Bluebaum, M","Rodrigue-Lemieux, S",1,0
+2023,11,31,"Shirov, A","Zhalmakhanov, R",1,0
+2023,11,32,"Pichot, A","Tari, A",1,0
+2023,11,33,"Svane, F","Sadhwani, R",0.5,0
+2023,11,34,"Bachmann, A","Mamedov, R",0,0
+2023,11,35,"Suleymanli, A","Van Foreest, J",0.5,0
+2023,11,36,"Martirosyan, H","Durarbayli, V",0.5,0
+2023,11,37,"Mendonca, L","Xiong, J",1,0
+2023,11,38,"Grandelius, N","Vokhidov, S",0.5,0
+2023,11,39,"Nguyen, T","Abasov, N",1,0
+2023,11,40,"Krasenkow, M","Melkumyan, H",1,0
+2023,11,41,"Huschenbeth, N","Idani, P",1,0
+2023,11,42,"L'Ami, E","Theodorou, N",0.5,0
+2023,11,43,"Gukesh, D","Akobian, V",1,0
+2023,11,44,"Ivanchuk, V","Parligras, M",0,0
+2023,11,45,"Adhiban, B","Santos Latasa, J",0.5,0
+2023,11,46,"Dardha, D","Svane, R",0.5,0
+2023,11,47,"Warmerdam, M","Gurel, E",0.5,0
+2023,11,48,"Iturrizaga Bonelli, E","Greenfeld, A",1,0
+2023,11,49,"Kozak, A","Karthikeyan, M",1,0
+2023,11,50,"Lazavik, D","Mareco, S",1,0
+2023,11,51,"Royal, S","Wagner, D",0.5,0
+2023,11,52,"Donchenko, A","Gupta, A",0.5,0
+2023,11,53,"Wu, L","Henriquez Villagra, C",0,0
+2023,11,54,"Samunenkov, I","Sanal, V",0,0
+2023,11,55,"Fawzy, A","Maurizzi, M",0.5,0
+2023,11,56,"Kolbus, D","Fier, A",0.5,0
+2023,11,57,"Kollars, D","Amar, E",0,2
+2025,1,1,"Xiong, J","Praggnanandhaa, R",0.5,0
+2025,1,2,"Erigaisi, A","Chigaev, M",0.5,0
+2025,1,3,"Bacrot, E","Gukesh, D",0,0
+2025,1,4,"Firouzja, A","Amin, B",1,0
+2025,1,5,"Gurel, E","Keymer, V",0.5,0
+2025,1,6,"Abdusattorov, N","Ivic, V",1,0
+2025,1,7,"Hovhannisyan, R","Giri, A",0,0
+2025,1,8,"Aronian, L","Martirosyan, H",0.5,0
+2025,1,9,"Volokitin, A","Nepomniachtchi, I",0.5,0
+2025,1,10,"Mamedyarov, S","Cheparinov, I",0.5,0
+2025,1,11,"Sjugirov, S","Vachier Lagrave, M",0.5,0
+2025,1,12,"Niemann, H","Sargissian, G",0.5,0
+2025,1,13,"Anton Guijarro, D","Fedoseev, V",1,0
+2025,1,14,"Sindarov, J","Hakobyan, A",0.5,0
+2025,1,15,"Dardha, D","Yu, Y",0.5,0
+2025,1,16,"Vidit, S","Donchenko, A",1,0
+2025,1,17,"Ponomariov, R","Rapport, R",0.5,0
+2025,1,18,"Harikrishna, P","Demchenko, A",0,0
+2025,1,19,"Santos Latasa, J","Liang, A",0.5,0
+2025,1,20,"Nihal, Sarin","Svane, R",0.5,0
+2025,1,21,"Chopra, A","Maghsoodloo, P",0,0
+2025,1,22,"Sevian, S","Hammer, J",0.5,0
+2025,1,23,"Korobov, A","Van Foreest, J",0.5,0
+2025,1,24,"Dubov, D","Shirov, A",0.5,0
+2025,1,25,"Mendonca, L","Esipenko, A",0.5,0
+2025,1,26,"Sarana, A","Xu, X",0.5,0
+2025,1,27,"Najer, E","Eljanov, P",0.5,0
+2025,1,28,"Yakubboev, N","Mishra, A",0.5,0
+2025,1,29,"Maurizzi, M","Deac, B",0.5,0
+2025,1,30,"Robson, R","Lagarde, M",0.5,0
+2025,1,31,"Matlakov, M","Tabatabaei, M",0.5,0
+2025,1,32,"Bluebaum, M","Predke, A",0.5,0
+2025,1,33,"Ivanchuk, V","Murzin, V",0.5,0
+2025,1,34,"Shankland, S","Wagner, D",1,0
+2025,1,35,"Suleymanli, A","Karthikeyan, M",1,0
+2025,1,36,"Vitiugov, N","Kuzubov, Y",0.5,0
+2025,1,37,"Daneshvar, B","Artemiev, V",0.5,0
+2025,1,38,"Wojtaszek, R","Pranav, V",0.5,0
+2025,1,39,"Henriquez Villagra, C","Oparin, G",0.5,0
+2025,1,40,"Sadhwani, R","Moussard, J",0.5,0
+2025,1,41,"Narayanan, S L","Grischuk, A",0.5,0
+2025,1,42,"Saric, I","Warmerdam, M",0.5,0
+2025,1,43,"Gumularz, S","Sargsyan, S",0.5,0
+2025,1,44,"Gelfand, B","Jobava, B",1,0
+2025,1,45,"Muradli, M","Bjerre, J",0.5,0
+2025,1,46,"Mamedov, R","Mittal, A",0.5,0
+2025,1,47,"Zemlyanskii, I","Indjic, A",1,0
+2025,1,48,"Grandelius, N","Bartel, M",0.5,0
+2025,1,49,"Madaminov, M","Yuffa, D",0.5,0
+2025,1,50,"Kollars, D","Woodward, A",0.5,0
+2025,1,51,"Samunenkov, I","Lu, S",0.5,0
+2025,1,52,"Erdogmus, Y","Goryachkina, A",1,0
+2025,1,53,"Vakhidov, J","Theodorou, N",0.5,0
+2025,1,54,"Rodshtein, M","Abdisalimov, A",1,0
+2025,1,55,"Nigmatov, O","Vokhidov, S",0.5,0
+2025,1,56,"Svane, F","Suyarov, M",1,0
+2025,1,57,"Divya, D","Puranik, A",0,0
+2025,1,58,"Salem, A","Olisa, T",1,0
+2025,2,1,"Gukesh, D","Erdogmus, Y",0.5,0
+2025,2,2,"Rodshtein, M","Firouzja, A",0,0
+2025,2,3,"Svane, F","Abdusattorov, N",0.5,0
+2025,2,4,"Giri, A","Salem, A",0.5,0
+2025,2,5,"Puranik, A","Vidit, S",0.5,0
+2025,2,6,"Maghsoodloo, P","Anton Guijarro, D",1,0
+2025,2,7,"Demchenko, A","Shankland, S",1,0
+2025,2,8,"Suleymanli, A","Gelfand, B",0.5,0
+2025,2,9,"Praggnanandhaa, R","Zemlyanskii, I",1,0
+2025,2,10,"Martirosyan, H","Erigaisi, A",0,0
+2025,2,11,"Keymer, V","Xiong, J",1,0
+2025,2,12,"Chigaev, M","Aronian, L",0.5,0
+2025,2,13,"Nepomniachtchi, I","Gurel, E",1,0
+2025,2,14,"Sargissian, G","Mamedyarov, S",0.5,0
+2025,2,15,"Vachier Lagrave, M","Volokitin, A",1,0
+2025,2,16,"Cheparinov, I","Niemann, H",0.5,0
+2025,2,17,"Svane, R","Sindarov, J",0.5,0
+2025,2,18,"Yu, Y","Sjugirov, S",1,0
+2025,2,19,"Rapport, R","Dardha, D",1,0
+2025,2,20,"Liang, A","Ponomariov, R",0.5,0
+2025,2,21,"Hakobyan, A","Nihal, Sarin",0,0
+2025,2,22,"Shirov, A","Sevian, S",0.5,0
+2025,2,23,"Van Foreest, J","Santos Latasa, J",0.5,0
+2025,2,24,"Hammer, J","Dubov, D",0.5,0
+2025,2,25,"Esipenko, A","Korobov, A",1,0
+2025,2,26,"Mishra, A","Sarana, A",1,0
+2025,2,27,"Eljanov, P","Mendonca, L",0,0
+2025,2,28,"Xu, X","Yakubboev, N",0,0
+2025,2,29,"Deac, B","Najer, E",0.5,0
+2025,2,30,"Predke, A","Robson, R",1,0
+2025,2,31,"Tabatabaei, M","Maurizzi, M",0.5,0
+2025,2,32,"Lagarde, M","Bluebaum, M",0.5,0
+2025,2,33,"Murzin, V","Matlakov, M",0.5,0
+2025,2,34,"Pranav, V","Vitiugov, N",0.5,0
+2025,2,35,"Artemiev, V","Ivanchuk, V",0.5,0
+2025,2,36,"Kuzubov, Y","Wojtaszek, R",1,0
+2025,2,37,"Oparin, G","Daneshvar, B",1,0
+2025,2,38,"Warmerdam, M","Sadhwani, R",0.5,0
+2025,2,39,"Grischuk, A","Henriquez Villagra, C",0,0
+2025,2,40,"Moussard, J","Saric, I",1,0
+2025,2,41,"Sargsyan, S","Narayanan, S L",0.5,0
+2025,2,42,"Bjerre, J","Gumularz, S",0,0
+2025,2,43,"Bartel, M","Mamedov, R",1,0
+2025,2,44,"Woodward, A","Grandelius, N",0.5,0
+2025,2,45,"Yuffa, D","Muradli, M",1,0
+2025,2,46,"Mittal, A","Kollars, D",0.5,0
+2025,2,47,"Lu, S","Madaminov, M",0.5,0
+2025,2,48,"Theodorou, N","Samunenkov, I",0.5,0
+2025,2,49,"Vokhidov, S","Vakhidov, J",0.5,0
+2025,2,50,"Fedoseev, V","Nigmatov, O",1,0
+2025,2,51,"Wagner, D","Harikrishna, P",0.5,0
+2025,2,52,"Karthikeyan, M","Chopra, A",0,0
+2025,2,53,"Indjic, A","Jobava, B",0.5,0
+2025,2,54,"Goryachkina, A","Bacrot, E",0.5,0
+2025,2,55,"Amin, B","Abdisalimov, A",1,0
+2025,2,56,"Ivic, V","Suyarov, M",0.5,0
+2025,2,57,"Donchenko, A","Divya, D",0.5,0
+2025,2,58,"Olisa, T","Hovhannisyan, R",0,0
+2025,3,1,"Firouzja, A","Maghsoodloo, P",0,0
+2025,3,2,"Erigaisi, A","Demchenko, A",1,0
+2025,3,3,"Gelfand, B","Praggnanandhaa, R",0,0
+2025,3,4,"Yuffa, D","Gukesh, D",0,0
+2025,3,5,"Erdogmus, Y","Keymer, V",0.5,0
+2025,3,6,"Abdusattorov, N","Puranik, A",1,0
+2025,3,7,"Giri, A","Svane, F",0.5,0
+2025,3,8,"Salem, A","Nepomniachtchi, I",0.5,0
+2025,3,9,"Mendonca, L","Vachier Lagrave, M",0.5,0
+2025,3,10,"Mishra, A","Yu, Y",1,0
+2025,3,11,"Vidit, S","Predke, A",0.5,0
+2025,3,12,"Rapport, R","Suleymanli, A",0.5,0
+2025,3,13,"Nihal, Sarin","Kuzubov, Y",0.5,0
+2025,3,14,"Henriquez Villagra, C","Esipenko, A",0.5,0
+2025,3,15,"Yakubboev, N","Moussard, J",0.5,0
+2025,3,16,"Gumularz, S","Oparin, G",1,0
+2025,3,17,"Aronian, L","Bartel, M",1,0
+2025,3,18,"Mamedyarov, S","Amin, B",1,0
+2025,3,19,"Niemann, H","Svane, R",1,0
+2025,3,20,"Hovhannisyan, R","Fedoseev, V",1,0
+2025,3,21,"Sindarov, J","Cheparinov, I",0,0
+2025,3,22,"Anton Guijarro, D","Liang, A",0.5,0
+2025,3,23,"Sevian, S","Sargissian, G",0.5,0
+2025,3,24,"Ponomariov, R","Van Foreest, J",0.5,0
+2025,3,25,"Dubov, D","Lagarde, M",0.5,0
+2025,3,26,"Santos Latasa, J","Deac, B",0.5,0
+2025,3,27,"Chopra, A","Tabatabaei, M",0.5,0
+2025,3,28,"Bluebaum, M","Hammer, J",1,0
+2025,3,29,"Najer, E","Murzin, V",0.5,0
+2025,3,30,"Shankland, S","Shirov, A",0.5,0
+2025,3,31,"Vitiugov, N","Warmerdam, M",1,0
+2025,3,32,"Maurizzi, M","Artemiev, V",1,0
+2025,3,33,"Sadhwani, R","Woodward, A",0,0
+2025,3,34,"Matlakov, M","Sargsyan, S",0.5,0
+2025,3,35,"Grandelius, N","Mittal, A",0,0
+2025,3,36,"Kollars, D","Pranav, V",0,0
+2025,3,37,"Ivanchuk, V","Lu, S",1,0
+2025,3,38,"Narayanan, S L","Theodorou, N",0.5,0
+2025,3,39,"Zemlyanskii, I","Rodshtein, M",0,0
+2025,3,40,"Madaminov, M","Vokhidov, S",0.5,0
+2025,3,41,"Samunenkov, I","Chigaev, M",0.5,0
+2025,3,42,"Vakhidov, J","Harikrishna, P",0,0
+2025,3,43,"Sarana, A","Volokitin, A",0,0
+2025,3,44,"Sjugirov, S","Eljanov, P",0,0
+2025,3,45,"Robson, R","Hakobyan, A",0.5,0
+2025,3,46,"Wojtaszek, R","Dardha, D",0.5,0
+2025,3,47,"Korobov, A","Grischuk, A",0.5,0
+2025,3,48,"Saric, I","Donchenko, A",0.5,0
+2025,3,49,"Daneshvar, B","Bjerre, J",0.5,0
+2025,3,50,"Mamedov, R","Xu, X",1,0
+2025,3,51,"Muradli, M","Indjic, A",0.5,0
+2025,3,52,"Xiong, J","Wagner, D",1,0
+2025,3,53,"Jobava, B","Bacrot, E",0.5,0
+2025,3,54,"Gurel, E","Goryachkina, A",0.5,0
+2025,3,55,"Nigmatov, O","Ivic, V",1,0
+2025,3,56,"Suyarov, M","Martirosyan, H",0.5,0
+2025,3,57,"Divya, D","Karthikeyan, M",0.5,0
+2025,3,58,"Abdisalimov, A","Olisa, T",0.5,0
+2025,4,1,"Maghsoodloo, P","Abdusattorov, N",0.5,0
+2025,4,2,"Praggnanandhaa, R","Mishra, A",0.5,0
+2025,4,3,"Gukesh, D","Erigaisi, A",0.5,0
+2025,4,4,"Firouzja, A","Gumularz, S",0.5,0
+2025,4,5,"Keymer, V","Svane, F",1,0
+2025,4,6,"Cheparinov, I","Giri, A",0.5,0
+2025,4,7,"Salem, A","Aronian, L",0.5,0
+2025,4,8,"Nepomniachtchi, I","Hovhannisyan, R",0.5,0
+2025,4,9,"Demchenko, A","Mamedyarov, S",0.5,0
+2025,4,10,"Vachier Lagrave, M","Maurizzi, M",0,0
+2025,4,11,"Mendonca, L","Niemann, H",0.5,0
+2025,4,12,"Ivanchuk, V","Vidit, S",0.5,0
+2025,4,13,"Predke, A","Rapport, R",0,0
+2025,4,14,"Pranav, V","Nihal, Sarin",0.5,0
+2025,4,15,"Esipenko, A","Suleymanli, A",0.5,0
+2025,4,16,"Kuzubov, Y","Yakubboev, N",0,0
+2025,4,17,"Henriquez Villagra, C","Bluebaum, M",0,0
+2025,4,18,"Moussard, J","Vitiugov, N",0,0
+2025,4,19,"Mittal, A","Erdogmus, Y",0,0
+2025,4,20,"Woodward, A","Rodshtein, M",0.5,0
+2025,4,21,"Yu, Y","Puranik, A",0.5,0
+2025,4,22,"Harikrishna, P","Xiong, J",0.5,0
+2025,4,23,"Liang, A","Chopra, A",1,0
+2025,4,24,"Chigaev, M","Sevian, S",0,0
+2025,4,25,"Van Foreest, J","Anton Guijarro, D",1,0
+2025,4,26,"Volokitin, A","Dubov, D",0.5,0
+2025,4,27,"Eljanov, P","Ponomariov, R",0.5,0
+2025,4,28,"Deac, B","Matlakov, M",0.5,0
+2025,4,29,"Tabatabaei, M","Santos Latasa, J",1,0
+2025,4,30,"Murzin, V","Narayanan, S L",0.5,0
+2025,4,31,"Sargissian, G","Shankland, S",0,0
+2025,4,32,"Oparin, G","Najer, E",1,0
+2025,4,33,"Sargsyan, S","Madaminov, M",1,0
+2025,4,34,"Shirov, A","Gelfand, B",0.5,0
+2025,4,35,"Lagarde, M","Mamedov, R",0.5,0
+2025,4,36,"Bartel, M","Yuffa, D",0.5,0
+2025,4,37,"Theodorou, N","Nigmatov, O",1,0
+2025,4,38,"Vokhidov, S","Samunenkov, I",0.5,0
+2025,4,39,"Fedoseev, V","Martirosyan, H",1,0
+2025,4,40,"Dardha, D","Sindarov, J",0.5,0
+2025,4,41,"Donchenko, A","Robson, R",0.5,0
+2025,4,42,"Artemiev, V","Hakobyan, A",0.5,0
+2025,4,43,"Svane, R","Wojtaszek, R",0.5,0
+2025,4,44,"Hammer, J","Sadhwani, R",0,0
+2025,4,45,"Grischuk, A","Daneshvar, B",0.5,0
+2025,4,46,"Jobava, B","Saric, I",0.5,0
+2025,4,47,"Bjerre, J","Korobov, A",1,0
+2025,4,48,"Indjic, A","Vakhidov, J",1,0
+2025,4,49,"Warmerdam, M","Grandelius, N",0.5,0
+2025,4,50,"Goryachkina, A","Kollars, D",1,0
+2025,4,51,"Lu, S","Muradli, M",1,0
+2025,4,52,"Bacrot, E","Zemlyanskii, I",0.5,0
+2025,4,53,"Suyarov, M","Gurel, E",0.5,0
+2025,4,54,"Wagner, D","Sarana, A",0.5,0
+2025,4,55,"Karthikeyan, M","Xu, X",0.5,0
+2025,4,56,"Ivic, V","Abdisalimov, A",1,0
+2025,4,57,"Amin, B","Divya, D",0,0
+2025,4,58,"Olisa, T","Sjugirov, S",0,0
+2025,5,1,"Rapport, R","Maghsoodloo, P",0,0
+2025,5,2,"Bluebaum, M","Praggnanandhaa, R",1,0
+2025,5,3,"Erigaisi, A","Vitiugov, N",1,0
+2025,5,4,"Mishra, A","Gukesh, D",1,0
+2025,5,5,"Maurizzi, M","Keymer, V",1,0
+2025,5,6,"Abdusattorov, N","Erdogmus, Y",0.5,0
+2025,5,7,"Yakubboev, N","Gumularz, S",0.5,0
+2025,5,8,"Shankland, S","Firouzja, A",0,0
+2025,5,9,"Giri, A","Oparin, G",1,0
+2025,5,10,"Aronian, L","Sargsyan, S",0.5,0
+2025,5,11,"Theodorou, N","Nepomniachtchi, I",0.5,0
+2025,5,12,"Mamedyarov, S","Salem, A",1,0
+2025,5,13,"Niemann, H","Demchenko, A",0.5,0
+2025,5,14,"Vidit, S","Cheparinov, I",0.5,0
+2025,5,15,"Rodshtein, M","Liang, A",1,0
+2025,5,16,"Nihal, Sarin","Mendonca, L",1,0
+2025,5,17,"Sevian, S","Ivanchuk, V",0.5,0
+2025,5,18,"Hovhannisyan, R","Van Foreest, J",0.5,0
+2025,5,19,"Pranav, V","Esipenko, A",1,0
+2025,5,20,"Suleymanli, A","Tabatabaei, M",0,0
+2025,5,21,"Vachier Lagrave, M","Woodward, A",1,0
+2025,5,22,"Puranik, A","Fedoseev, V",1,0
+2025,5,23,"Xiong, J","Yu, Y",0.5,0
+2025,5,24,"Volokitin, A","Harikrishna, P",0.5,0
+2025,5,25,"Dubov, D","Predke, A",1,0
+2025,5,26,"Shirov, A","Eljanov, P",1,0
+2025,5,27,"Ponomariov, R","Deac, B",0.5,0
+2025,5,28,"Lagarde, M","Murzin, V",0.5,0
+2025,5,29,"Sadhwani, R","Kuzubov, Y",0.5,0
+2025,5,30,"Gelfand, B","Henriquez Villagra, C",0.5,0
+2025,5,31,"Matlakov, M","Bjerre, J",0.5,0
+2025,5,32,"Mamedov, R","Moussard, J",1,0
+2025,5,33,"Samunenkov, I","Indjic, A",1,0
+2025,5,34,"Yuffa, D","Mittal, A",0.5,0
+2025,5,35,"Narayanan, S L","Lu, S",0.5,0
+2025,5,36,"Svane, F","Bartel, M",0,0
+2025,5,37,"Sindarov, J","Goryachkina, A",1,0
+2025,5,38,"Robson, R","Dardha, D",1,0
+2025,5,39,"Santos Latasa, J","Artemiev, V",0.5,0
+2025,5,40,"Hakobyan, A","Wojtaszek, R",0.5,0
+2025,5,41,"Chopra, A","Grischuk, A",0.5,0
+2025,5,42,"Saric, I","Svane, R",1,0
+2025,5,43,"Grandelius, N","Donchenko, A",1,0
+2025,5,44,"Najer, E","Chigaev, M",0.5,0
+2025,5,45,"Daneshvar, B","Bacrot, E",0,0
+2025,5,46,"Gurel, E","Warmerdam, M",1,0
+2025,5,47,"Zemlyanskii, I","Ivic, V",1,0
+2025,5,48,"Sjugirov, S","Jobava, B",0.5,0
+2025,5,49,"Madaminov, M","Sargissian, G",0.5,0
+2025,5,50,"Anton Guijarro, D","Suyarov, M",0.5,0
+2025,5,51,"Nigmatov, O","Sarana, A",0.5,0
+2025,5,52,"Korobov, A","Karthikeyan, M",1,0
+2025,5,53,"Kollars, D","Hammer, J",1,0
+2025,5,54,"Vakhidov, J","Amin, B",0.5,0
+2025,5,55,"Martirosyan, H","Wagner, D",1,0
+2025,5,56,"Xu, X","Olisa, T",1,0
+2025,5,57,"Divya, D","Vokhidov, S",0,0
+2025,5,58,"Abdisalimov, A","Muradli, M",1,0
+2025,6,1,"Maghsoodloo, P","Erigaisi, A",0.5,0
+2025,6,2,"Bluebaum, M","Mishra, A",0.5,0
+2025,6,3,"Maurizzi, M","Giri, A",0,0
+2025,6,4,"Tabatabaei, M","Firouzja, A",0.5,0
+2025,6,5,"Rodshtein, M","Abdusattorov, N",0.5,0
+2025,6,6,"Erdogmus, Y","Mamedyarov, S",0.5,0
+2025,6,7,"Gumularz, S","Nihal, Sarin",0,0
+2025,6,8,"Yakubboev, N","Pranav, V",0.5,0
+2025,6,9,"Praggnanandhaa, R","Mamedov, R",0.5,0
+2025,6,10,"Gukesh, D","Theodorou, N",0,0
+2025,6,11,"Keymer, V","Hovhannisyan, R",1,0
+2025,6,12,"Vitiugov, N","Aronian, L",0.5,0
+2025,6,13,"Nepomniachtchi, I","Shirov, A",0.5,0
+2025,6,14,"Sargsyan, S","Vachier Lagrave, M",1,0
+2025,6,15,"Vokhidov, S","Niemann, H",0,0
+2025,6,16,"Demchenko, A","Vidit, S",0,0
+2025,6,17,"Puranik, A","Rapport, R",0.5,0
+2025,6,18,"Cheparinov, I","Sevian, S",0.5,0
+2025,6,19,"Van Foreest, J","Ivanchuk, V",1,0
+2025,6,20,"Bartel, M","Dubov, D",0.5,0
+2025,6,21,"Yu, Y","Samunenkov, I",1,0
+2025,6,22,"Salem, A","Sindarov, J",0.5,0
+2025,6,23,"Harikrishna, P","Gurel, E",0.5,0
+2025,6,24,"Liang, A","Xiong, J",0.5,0
+2025,6,25,"Esipenko, A","Volokitin, A",1,0
+2025,6,26,"Deac, B","Mendonca, L",0,0
+2025,6,27,"Bacrot, E","Robson, R",0.5,0
+2025,6,28,"Murzin, V","Ponomariov, R",0.5,0
+2025,6,29,"Shankland, S","Lagarde, M",0.5,0
+2025,6,30,"Oparin, G","Matlakov, M",0.5,0
+2025,6,31,"Suleymanli, A","Sadhwani, R",0.5,0
+2025,6,32,"Kuzubov, Y","Saric, I",0,0
+2025,6,33,"Mittal, A","Gelfand, B",0.5,0
+2025,6,34,"Bjerre, J","Henriquez Villagra, C",0,0
+2025,6,35,"Narayanan, S L","Grandelius, N",0.5,0
+2025,6,36,"Woodward, A","Yuffa, D",1,0
+2025,6,37,"Lu, S","Zemlyanskii, I",0.5,0
+2025,6,38,"Fedoseev, V","Hakobyan, A",0.5,0
+2025,6,39,"Eljanov, P","Santos Latasa, J",0.5,0
+2025,6,40,"Artemiev, V","Chopra, A",0.5,0
+2025,6,41,"Wojtaszek, R","Korobov, A",0,0
+2025,6,42,"Grischuk, A","Xu, X",1,0
+2025,6,43,"Indjic, A","Najer, E",0,0
+2025,6,44,"Predke, A","Kollars, D",1,0
+2025,6,45,"Moussard, J","Svane, F",0.5,0
+2025,6,46,"Chigaev, M","Madaminov, M",1,0
+2025,6,47,"Martirosyan, H","Nigmatov, O",0,0
+2025,6,48,"Goryachkina, A","Sjugirov, S",0,0
+2025,6,49,"Jobava, B","Anton Guijarro, D",0.5,0
+2025,6,50,"Amin, B","Suyarov, M",1,0
+2025,6,51,"Sarana, A","Svane, R",0.5,0
+2025,6,52,"Ivic, V","Daneshvar, B",1,0
+2025,6,53,"Dardha, D","Warmerdam, M",0.5,0
+2025,6,54,"Donchenko, A","Vakhidov, J",1,0
+2025,6,55,"Karthikeyan, M","Abdisalimov, A",0.5,0
+2025,6,56,"Muradli, M","Hammer, J",0.5,0
+2025,6,57,"Sargissian, G","Divya, D",0.5,0
+2025,6,58,"Wagner, D","Olisa, T",1,0
+2025,7,1,"Nihal, Sarin","Maghsoodloo, P",1,0
+2025,7,2,"Erigaisi, A","Bluebaum, M",0,0
+2025,7,3,"Giri, A","Mishra, A",0.5,0
+2025,7,4,"Firouzja, A","Yakubboev, N",1,0
+2025,7,5,"Theodorou, N","Keymer, V",0.5,0
+2025,7,6,"Abdusattorov, N","Tabatabaei, M",1,0
+2025,7,7,"Mamedyarov, S","Sargsyan, S",0.5,0
+2025,7,8,"Niemann, H","Erdogmus, Y",1,0
+2025,7,9,"Vidit, S","Maurizzi, M",1,0
+2025,7,10,"Pranav, V","Van Foreest, J",0.5,0
+2025,7,11,"Praggnanandhaa, R","Rodshtein, M",1,0
+2025,7,12,"Aronian, L","Puranik, A",0.5,0
+2025,7,13,"Mamedov, R","Nepomniachtchi, I",0,0
+2025,7,14,"Mendonca, L","Yu, Y",0,0
+2025,7,15,"Rapport, R","Cheparinov, I",1,0
+2025,7,16,"Sevian, S","Gumularz, S",0.5,0
+2025,7,17,"Dubov, D","Woodward, A",0.5,0
+2025,7,18,"Shirov, A","Esipenko, A",0.5,0
+2025,7,19,"Henriquez Villagra, C","Vitiugov, N",0.5,0
+2025,7,20,"Saric, I","Bartel, M",0.5,0
+2025,7,21,"Gurel, E","Gukesh, D",1,0
+2025,7,22,"Vachier Lagrave, M","Bacrot, E",1,0
+2025,7,23,"Sindarov, J","Hovhannisyan, R",1,0
+2025,7,24,"Sjugirov, S","Harikrishna, P",0.5,0
+2025,7,25,"Korobov, A","Liang, A",0,0
+2025,7,26,"Robson, R","Demchenko, A",0.5,0
+2025,7,27,"Zemlyanskii, I","Murzin, V",0.5,0
+2025,7,28,"Ponomariov, R","Shankland, S",0.5,0
+2025,7,29,"Lagarde, M","Oparin, G",0.5,0
+2025,7,30,"Sadhwani, R","Predke, A",0.5,0
+2025,7,31,"Najer, E","Grischuk, A",0.5,0
+2025,7,32,"Gelfand, B","Narayanan, S L",0.5,0
+2025,7,33,"Grandelius, N","Suleymanli, A",0.5,0
+2025,7,34,"Matlakov, M","Lu, S",0.5,0
+2025,7,35,"Ivanchuk, V","Vokhidov, S",0.5,0
+2025,7,36,"Samunenkov, I","Salem, A",0,0
+2025,7,37,"Xiong, J","Mittal, A",0.5,0
+2025,7,38,"Nigmatov, O","Chigaev, M",0,0
+2025,7,39,"Sargissian, G","Fedoseev, V",0,0
+2025,7,40,"Anton Guijarro, D","Eljanov, P",1,0
+2025,7,41,"Hakobyan, A","Deac, B",1,0
+2025,7,42,"Donchenko, A","Artemiev, V",0,0
+2025,7,43,"Santos Latasa, J","Bjerre, J",0,0
+2025,7,44,"Yuffa, D","Kuzubov, Y",0,0
+2025,7,45,"Svane, F","Jobava, B",0.5,0
+2025,7,46,"Chopra, A","Amin, B",0.5,0
+2025,7,47,"Volokitin, A","Moussard, J",0.5,0
+2025,7,48,"Warmerdam, M","Sarana, A",0.5,0
+2025,7,49,"Xu, X","Wojtaszek, R",0.5,0
+2025,7,50,"Madaminov, M","Indjic, A",0.5,0
+2025,7,51,"Kollars, D","Wagner, D",1,0
+2025,7,52,"Abdisalimov, A","Martirosyan, H",1,0
+2025,7,53,"Suyarov, M","Dardha, D",0,0
+2025,7,54,"Svane, R","Goryachkina, A",0.5,0
+2025,7,55,"Hammer, J","Karthikeyan, M",0,0
+2025,7,56,"Daneshvar, B","Muradli, M",1,0
+2025,7,57,"Divya, D","Ivic, V",1,0
+2025,7,58,"Olisa, T","Vakhidov, J",0,0
+2025,8,1,"Bluebaum, M","Nihal, Sarin",0.5,0
+2025,8,2,"Firouzja, A","Niemann, H",0.5,0
+2025,8,3,"Mishra, A","Abdusattorov, N",0.5,0
+2025,8,4,"Maghsoodloo, P","Giri, A",0.5,0
+2025,8,5,"Keymer, V","Vidit, S",1,0
+2025,8,6,"Rapport, R","Praggnanandhaa, R",0.5,0
+2025,8,7,"Sargsyan, S","Erigaisi, A",0.5,0
+2025,8,8,"Nepomniachtchi, I","Pranav, V",0.5,0
+2025,8,9,"Van Foreest, J","Mamedyarov, S",1,0
+2025,8,10,"Yu, Y","Theodorou, N",0.5,0
+2025,8,11,"Erdogmus, Y","Aronian, L",1,0
+2025,8,12,"Rodshtein, M","Vachier Lagrave, M",0,0
+2025,8,13,"Puranik, A","Sindarov, J",0.5,0
+2025,8,14,"Liang, A","Salem, A",1,0
+2025,8,15,"Bartel, M","Sevian, S",0,0
+2025,8,16,"Chigaev, M","Dubov, D",0.5,0
+2025,8,17,"Esipenko, A","Gurel, E",0.5,0
+2025,8,18,"Woodward, A","Yakubboev, N",0.5,0
+2025,8,19,"Tabatabaei, M","Shirov, A",0.5,0
+2025,8,20,"Vitiugov, N","Maurizzi, M",0,0
+2025,8,21,"Gumularz, S","Saric, I",0,0
+2025,8,22,"Fedoseev, V","Henriquez Villagra, C",1,0
+2025,8,23,"Harikrishna, P","Anton Guijarro, D",0,0
+2025,8,24,"Sjugirov, S","Robson, R",0.5,0
+2025,8,25,"Murzin, V","Mendonca, L",0.5,0
+2025,8,26,"Hakobyan, A","Shankland, S",1,0
+2025,8,27,"Artemiev, V","Ponomariov, R",0.5,0
+2025,8,28,"Oparin, G","Ivanchuk, V",1,0
+2025,8,29,"Mittal, A","Sadhwani, R",0.5,0
+2025,8,30,"Grischuk, A","Lagarde, M",0.5,0
+2025,8,31,"Demchenko, A","Gelfand, B",1,0
+2025,8,32,"Bjerre, J","Najer, E",1,0
+2025,8,33,"Matlakov, M","Mamedov, R",0,0
+2025,8,34,"Predke, A","Grandelius, N",0.5,0
+2025,8,35,"Lu, S","Suleymanli, A",0.5,0
+2025,8,36,"Vokhidov, S","Narayanan, S L",0.5,0
+2025,8,37,"Kuzubov, Y","Xiong, J",0.5,0
+2025,8,38,"Cheparinov, I","Zemlyanskii, I",0.5,0
+2025,8,39,"Moussard, J","Kollars, D",0.5,0
+2025,8,40,"Abdisalimov, A","Svane, F",1,0
+2025,8,41,"Bacrot, E","Chopra, A",0.5,0
+2025,8,42,"Amin, B","Korobov, A",0,0
+2025,8,43,"Hovhannisyan, R","Samunenkov, I",0.5,0
+2025,8,44,"Jobava, B","Volokitin, A",0,0
+2025,8,45,"Dardha, D","Nigmatov, O",1,0
+2025,8,46,"Sarana, A","Donchenko, A",0.5,0
+2025,8,47,"Eljanov, P","Svane, R",0.5,0
+2025,8,48,"Deac, B","Xu, X",0.5,0
+2025,8,49,"Karthikeyan, M","Santos Latasa, J",1,0
+2025,8,50,"Wojtaszek, R","Daneshvar, B",0.5,0
+2025,8,51,"Indjic, A","Warmerdam, M",1,0
+2025,8,52,"Goryachkina, A","Yuffa, D",1,0
+2025,8,53,"Ivic, V","Madaminov, M",1,0
+2025,8,54,"Vakhidov, J","Sargissian, G",0.5,0
+2025,8,55,"Wagner, D","Suyarov, M",0.5,0
+2025,8,56,"Martirosyan, H","Hammer, J",0.5,0
+2025,8,57,"Gukesh, D","Divya, D",0.5,0
+2025,8,58,"Muradli, M","Olisa, T",1,0
+2025,9,1,"Nihal, Sarin","Firouzja, A",0,0
+2025,9,2,"Abdusattorov, N","Bluebaum, M",0.5,0
+2025,9,3,"Maghsoodloo, P","Keymer, V",0,0
+2025,9,4,"Giri, A","Van Foreest, J",1,0
+2025,9,5,"Niemann, H","Mishra, A",0.5,0
+2025,9,6,"Praggnanandhaa, R","Liang, A",0.5,0
+2025,9,7,"Erigaisi, A","Sevian, S",1,0
+2025,9,8,"Saric, I","Nepomniachtchi, I",0.5,0
+2025,9,9,"Vachier Lagrave, M","Erdogmus, Y",1,0
+2025,9,10,"Maurizzi, M","Yu, Y",0,0
+2025,9,11,"Vidit, S","Sargsyan, S",0.5,0
+2025,9,12,"Theodorou, N","Rapport, R",0.5,0
+2025,9,13,"Pranav, V","Tabatabaei, M",0,0
+2025,9,14,"Mamedyarov, S","Puranik, A",1,0
+2025,9,15,"Mamedov, R","Fedoseev, V",0.5,0
+2025,9,16,"Sindarov, J","Chigaev, M",1,0
+2025,9,17,"Dubov, D","Hakobyan, A",0.5,0
+2025,9,18,"Anton Guijarro, D","Esipenko, A",0.5,0
+2025,9,19,"Yakubboev, N","Demchenko, A",1,0
+2025,9,20,"Gurel, E","Oparin, G",0.5,0
+2025,9,21,"Shirov, A","Bjerre, J",1,0
+2025,9,22,"Aronian, L","Woodward, A",0,0
+2025,9,23,"Robson, R","Kuzubov, Y",0.5,0
+2025,9,24,"Korobov, A","Murzin, V",0,0
+2025,9,25,"Ponomariov, R","Vitiugov, N",0.5,0
+2025,9,26,"Mendonca, L","Artemiev, V",0.5,0
+2025,9,27,"Sadhwani, R","Dardha, D",0.5,0
+2025,9,28,"Suleymanli, A","Grischuk, A",0.5,0
+2025,9,29,"Grandelius, N","Gumularz, S",1,0
+2025,9,30,"Lagarde, M","Lu, S",0.5,0
+2025,9,31,"Henriquez Villagra, C","Rodshtein, M",0.5,0
+2025,9,32,"Zemlyanskii, I","Vokhidov, S",0,0
+2025,9,33,"Salem, A","Predke, A",0,0
+2025,9,34,"Xiong, J","Bartel, M",1,0
+2025,9,35,"Volokitin, A","Mittal, A",0,0
+2025,9,36,"Narayanan, S L","Cheparinov, I",0.5,0
+2025,9,37,"Harikrishna, P","Abdisalimov, A",1,0
+2025,9,38,"Hovhannisyan, R","Gukesh, D",0.5,0
+2025,9,39,"Shankland, S","Moussard, J",0.5,0
+2025,9,40,"Najer, E","Karthikeyan, M",0.5,0
+2025,9,41,"Gelfand, B","Goryachkina, A",0,0
+2025,9,42,"Chopra, A","Indjic, A",0.5,0
+2025,9,43,"Kollars, D","Matlakov, M",1,0
+2025,9,44,"Ivanchuk, V","Bacrot, E",1,0
+2025,9,45,"Samunenkov, I","Ivic, V",0.5,0
+2025,9,46,"Daneshvar, B","Sarana, A",0.5,0
+2025,9,47,"Donchenko, A","Eljanov, P",1,0
+2025,9,48,"Svane, R","Deac, B",0.5,0
+2025,9,49,"Nigmatov, O","Wojtaszek, R",0,0
+2025,9,50,"Svane, F","Vakhidov, J",1,0
+2025,9,51,"Xu, X","Amin, B",0.5,0
+2025,9,52,"Sargissian, G","Jobava, B",1,0
+2025,9,53,"Yuffa, D","Wagner, D",0.5,0
+2025,9,54,"Warmerdam, M","Martirosyan, H",0.5,0
+2025,9,55,"Suyarov, M","Muradli, M",0,0
+2025,9,56,"Hammer, J","Santos Latasa, J",0.5,0
+2025,9,57,"Divya, D","Sjugirov, S",0,0
+2025,9,58,"Olisa, T","Madaminov, M",0,0
+2025,10,1,"Firouzja, A","Giri, A",0.5,0
+2025,10,2,"Keymer, V","Bluebaum, M",0.5,0
+2025,10,3,"Yu, Y","Erigaisi, A",0.5,0
+2025,10,4,"Nihal, Sarin","Abdusattorov, N",0.5,0
+2025,10,5,"Mishra, A","Vachier Lagrave, M",0.5,0
+2025,10,6,"Niemann, H","Praggnanandhaa, R",1,0
+2025,10,7,"Nepomniachtchi, I","Yakubboev, N",0.5,0
+2025,10,8,"Tabatabaei, M","Mamedyarov, S",0.5,0
+2025,10,9,"Van Foreest, J","Sindarov, J",0.5,0
+2025,10,10,"Saric, I","Vidit, S",0,0
+2025,10,11,"Sargsyan, S","Rapport, R",0.5,0
+2025,10,12,"Liang, A","Theodorou, N",1,0
+2025,10,13,"Woodward, A","Maghsoodloo, P",1,0
+2025,10,14,"Murzin, V","Shirov, A",0.5,0
+2025,10,15,"Fedoseev, V","Xiong, J",1,0
+2025,10,16,"Sevian, S","Gurel, E",1,0
+2025,10,17,"Mittal, A","Dubov, D",0.5,0
+2025,10,18,"Esipenko, A","Sjugirov, S",1,0
+2025,10,19,"Oparin, G","Anton Guijarro, D",1,0
+2025,10,20,"Predke, A","Mamedov, R",1,0
+2025,10,21,"Hakobyan, A","Grandelius, N",0.5,0
+2025,10,22,"Erdogmus, Y","Maurizzi, M",0.5,0
+2025,10,23,"Vokhidov, S","Pranav, V",0.5,0
+2025,10,24,"Cheparinov, I","Harikrishna, P",0,0
+2025,10,25,"Goryachkina, A","Robson, R",0.5,0
+2025,10,26,"Vitiugov, N","Mendonca, L",0.5,0
+2025,10,27,"Artemiev, V","Lagarde, M",0,0
+2025,10,28,"Demchenko, A","Sadhwani, R",0,0
+2025,10,29,"Grischuk, A","Ponomariov, R",0.5,0
+2025,10,30,"Bjerre, J","Ivanchuk, V",0,0
+2025,10,31,"Dardha, D","Kollars, D",0.5,0
+2025,10,32,"Lu, S","Henriquez Villagra, C",1,0
+2025,10,33,"Kuzubov, Y","Rodshtein, M",0,0
+2025,10,34,"Puranik, A","Suleymanli, A",0.5,0
+2025,10,35,"Chigaev, M","Narayanan, S L",0,0
+2025,10,36,"Gukesh, D","Sargissian, G",1,0
+2025,10,37,"Aronian, L","Donchenko, A",0.5,0
+2025,10,38,"Shankland, S","Chopra, A",0.5,0
+2025,10,39,"Karthikeyan, M","Zemlyanskii, I",0.5,0
+2025,10,40,"Wojtaszek, R","Najer, E",1,0
+2025,10,41,"Gumularz, S","Svane, F",0.5,0
+2025,10,42,"Moussard, J","Salem, A",1,0
+2025,10,43,"Ivic, V","Korobov, A",1,0
+2025,10,44,"Bartel, M","Hovhannisyan, R",0.5,0
+2025,10,45,"Abdisalimov, A","Volokitin, A",0,0
+2025,10,46,"Sarana, A","Samunenkov, I",0,0
+2025,10,47,"Deac, B","Daneshvar, B",0.5,0
+2025,10,48,"Xu, X","Gelfand, B",0.5,0
+2025,10,49,"Bacrot, E","Matlakov, M",0.5,0
+2025,10,50,"Muradli, M","Amin, B",0.5,0
+2025,10,51,"Madaminov, M","Svane, R",0.5,0
+2025,10,52,"Eljanov, P","Wagner, D",0.5,0
+2025,10,53,"Warmerdam, M","Yuffa, D",1,0
+2025,10,54,"Jobava, B","Martirosyan, H",0,0
+2025,10,55,"Santos Latasa, J","Nigmatov, O",1,0
+2025,10,56,"Vakhidov, J","Suyarov, M",0,0
+2025,10,57,"Indjic, A","Divya, D",0.5,0
+2025,10,58,"Hammer, J","Olisa, T",1,0
+2025,11,1,"Bluebaum, M","Firouzja, A",0.5,0
+2025,11,2,"Giri, A","Niemann, H",1,0
+2025,11,3,"Erigaisi, A","Keymer, V",0.5,0
+2025,11,4,"Abdusattorov, N","Liang, A",0.5,0
+2025,11,5,"Vachier Lagrave, M","Nihal, Sarin",0.5,0
+2025,11,6,"Woodward, A","Yu, Y",0.5,0
+2025,11,7,"Vidit, S","Mishra, A",0.5,0
+2025,11,8,"Esipenko, A","Nepomniachtchi, I",1,0
+2025,11,9,"Mamedyarov, S","Oparin, G",1,0
+2025,11,10,"Yakubboev, N","Fedoseev, V",1,0
+2025,11,11,"Sindarov, J","Sargsyan, S",0.5,0
+2025,11,12,"Rapport, R","Tabatabaei, M",1,0
+2025,11,13,"Sevian, S","Predke, A",1,0
+2025,11,14,"Shirov, A","Van Foreest, J",0.5,0
+2025,11,15,"Theodorou, N","Praggnanandhaa, R",0.5,0
+2025,11,16,"Rodshtein, M","Harikrishna, P",0,0
+2025,11,17,"Maghsoodloo, P","Mittal, A",0.5,0
+2025,11,18,"Dubov, D","Vokhidov, S",0.5,0
+2025,11,19,"Maurizzi, M","Murzin, V",0.5,0
+2025,11,20,"Sadhwani, R","Hakobyan, A",0.5,0
+2025,11,21,"Lagarde, M","Saric, I",0,0
+2025,11,22,"Ivanchuk, V","Grandelius, N",0.5,0
+2025,11,23,"Pranav, V","Lu, S",1,0
+2025,11,24,"Narayanan, S L","Erdogmus, Y",0.5,0
+2025,11,25,"Volokitin, A","Gukesh, D",0,0
+2025,11,26,"Robson, R","Ivic, V",0.5,0
+2025,11,27,"Sjugirov, S","Vitiugov, N",0.5,0
+2025,11,28,"Anton Guijarro, D","Wojtaszek, R",0.5,0
+2025,11,29,"Mendonca, L","Grischuk, A",0,0
+2025,11,30,"Mamedov, R","Dardha, D",1,0
+2025,11,31,"Kollars, D","Ponomariov, R",0.5,0
+2025,11,32,"Samunenkov, I","Puranik, A",1,0
+2025,11,33,"Xiong, J","Goryachkina, A",1,0
+2025,11,34,"Gurel, E","Moussard, J",0.5,0
+2025,11,35,"Suleymanli, A","Shankland, S",0,0
+2025,11,36,"Demchenko, A","Aronian, L",0.5,0
+2025,11,37,"Donchenko, A","Karthikeyan, M",1,0
+2025,11,38,"Henriquez Villagra, C","Artemiev, V",1,0
+2025,11,39,"Chopra, A","Bjerre, J",1,0
+2025,11,40,"Bartel, M","Indjic, A",0,0
+2025,11,41,"Svane, F","Kuzubov, Y",1,0
+2025,11,42,"Zemlyanskii, I","Chigaev, M",1,0
+2025,11,43,"Hovhannisyan, R","Gumularz, S",1,0
+2025,11,44,"Korobov, A","Deac, B",0.5,0
+2025,11,45,"Matlakov, M","Gelfand, B",0.5,0
+2025,11,46,"Salem, A","Xu, X",0.5,0
+2025,11,47,"Najer, E","Bacrot, E",0.5,0
+2025,11,48,"Amin, B","Warmerdam, M",0.5,0
+2025,11,49,"Martirosyan, H","Madaminov, M",1,0
+2025,11,50,"Sargissian, G","Muradli, M",1,0
+2025,11,51,"Daneshvar, B","Santos Latasa, J",1,0
+2025,11,52,"Svane, R","Abdisalimov, A",0,0
+2025,11,53,"Suyarov, M","Sarana, A",0.5,0
+2025,11,54,"Wagner, D","Hammer, J",0.5,0
+2025,11,55,"Yuffa, D","Eljanov, P",0.5,0
+2025,11,56,"Nigmatov, O","Vakhidov, J",0,0
+2025,11,57,"Divya, D","Cheparinov, I",0.5,0
+2025,11,58,"Olisa, T","Jobava, B",0.5,0
