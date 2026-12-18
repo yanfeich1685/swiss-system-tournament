@@ -97,6 +97,7 @@ def build_states(n, rounds):
     scores = [0] * n
     net = [0] * n  # number of games played as white minus as black
     last = [0] * n  # color in the most recent game, +1 white -1 black
+    same = [False] * n  # whether the two most recent games had the same color
     played = set()  # played pairs
     states = []
 
@@ -110,9 +111,9 @@ def build_states(n, rounds):
         return 0
 
     for boards in rounds:
-        actual = [(w, b) for (w, b, wp, bp, walkover) in boards]
+        absolute = [abs(net[i]) >= 2 or same[i] for i in range(n)]  # absolute color preference
         due = [due_of(i) for i in range(n)]
-        states.append((list(scores), due, set(played), actual))
+        states.append((list(scores), due, set(played), absolute))
         for (w, b, wp, bp, walkover) in boards:
             played.add((min(w, b), max(w, b)))
             scores[w] += wp
@@ -121,6 +122,8 @@ def build_states(n, rounds):
                 continue  # a walkover allocates no color
             net[w] += 1
             net[b] -= 1
+            same[w] = last[w] == 1
+            same[b] = last[b] == -1
             last[w] = 1
             last[b] = -1
 
@@ -168,9 +171,9 @@ def endpoints(n, scores, due, played):
 def actual_metrics(scores, due, boards):
     score_total, color_total = 0, 0
     for (w, b, wp, bp, walkover) in boards:
-        score_total += abs(scores[w] - scores[b])
-        if walkover:  # a walkover leaves no color preference unsatisfied
+        if walkover:  # not paired: no score cost and no color cost
             continue
+        score_total += abs(scores[w] - scores[b])
         if due[w] != 1:
             color_total += 1
         if due[b] != -1:
@@ -228,8 +231,8 @@ def full_front(n, scores, due, played, score_first, color_first):
     s_min, _ = score_first
     s_max, _ = color_first
     candidate = {score_first[0]: score_first[1], color_first[0]: color_first[1]}
-    for cap in range(int(s_min) + 1, int(s_max)):
-        s, c = min_color(n, scores, due, played, cap)
+    for k in range(1, int(s_max - s_min)):
+        s, c = min_color(n, scores, due, played, s_min + k)
         candidate[s] = min(candidate.get(s, c), c)
     front = []
     for s, c in sorted(candidate.items()):
@@ -255,7 +258,7 @@ def tight_instance(n):
     q = n // 2
     scores = [1] * q + [0] * q
     due = [-1] * q + [1] * q  # winners due black, losers due white
-    return scores, due, set()
+    return scores, due, {(i, q + i) for i in range(q)}  # first-round pairs have already met
 
 
 def front_summary(front):
@@ -290,13 +293,21 @@ def edition_analysis(year, data):
     states = build_states(n, rounds)
     table_header(year)
     out = []
+    checks = []
     for rnd in range(2, ROUNDS + 1):
-        scores, due, played, _ = states[rnd - 1]
+        scores, due, played, absolute = states[rnd - 1]
+        official = actual_metrics(scores, due, rounds[rnd - 1])
+        absent = {i for (w, b, _, _, walkover) in rounds[rnd - 1] if walkover for i in (w, b)}
+        active = [i for i in range(len(names)) if i not in absent]
+        new = {i: k for k, i in enumerate(active)}
+        n = len(active)
+        scores = [scores[i] for i in active]
+        due = [due[i] for i in active]
+        played = {(new[i], new[j]) for (i, j) in played if i in new and j in new}
         time_end = time.perf_counter()
         score_first, color_first = endpoints(n, scores, due, played)
         time_end = time.perf_counter() - time_end
         time_class = time.perf_counter()
-        official = actual_metrics(scores, due, rounds[rnd - 1])
         status = classify(n, scores, due, played, score_first, color_first, official)
         time_class = time.perf_counter() - time_class + time_end
         time_front = time.perf_counter()
@@ -307,6 +318,28 @@ def edition_analysis(year, data):
                k, cen_s, cen_c, dist, status, time_end, time_class, time_front)
         out.append(row)
         print(table_row(row), flush=True)
+    
+        # extra check: two players with the same absolute color preference must not meet,
+        # except that in the last round players with more than half of the points are exempt
+        strict = [k for k, i in enumerate(active)
+                  if absolute[i] and not (rnd == ROUNDS and scores[k] > (ROUNDS - 1) / 2)]
+        barred = {(i, j) for i in strict for j in strict if i < j and due[i] == due[j]}
+        for (w, b, _, _, walkover) in rounds[rnd - 1]:  # the official pairing obeys the rule
+            assert walkover or tuple(sorted((new[w], new[b]))) not in barred
+        sf, cf = endpoints(n, scores, due, played | barred)
+        status_rule = classify(n, scores, due, played | barred, sf, cf, official)
+        front_rule = full_front(n, scores, due, played | barred, sf, cf)
+        checks.append((rnd, official, status, status_rule, front, front_rule))
+    print()
+
+    print('With the absolute color rule, %d' % year)
+    for rnd, official, status, status_rule, front, front_rule in checks:
+        print('R%2d: official %s, status %s -> %s, front %s' % (
+            rnd, official, status, status_rule,
+            'unchanged' if front_rule == front else 'changes to %s' % front_rule))
+        if status == 'D':
+            print('     without the rule, dominated by %s' % [
+                p for p in front if p[0] <= official[0] and p[1] <= official[1]])
     print()
     return n, out
 
